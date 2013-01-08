@@ -116,3 +116,7 @@ The `db.writeStream()` interface factored out into a seperate module. Only requi
 
 <a name="tools"></a>
 ## [Tools](#tools)
+
+### [lev](https://github.com/hij1nx/lev)
+
+A CLI REPL interface for leveldb. Useful for exploring your leveldbs.
