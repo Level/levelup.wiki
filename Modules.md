@@ -1,11 +1,12 @@
 # Modules
 
- - [databases]()
- - [plugins]()
- - [modules]()
- - [tools]()
+ - [databases](#databases)
+ - [plugins](#plugins)
+ - [modules](#modules)
+ - [tools](#tools)
 
-## Databases
+<a name="database"></a>
+## [Databases](#databases)
 
 ### [levelup](https://github.com/rvagg/node-levelup)
 
@@ -32,7 +33,8 @@ synchronous API which will return from the cache only.
 level-cache also doubles as in memory implementation of the levelup interface so that
 it can be used in unit tests or other situations where you want mocks.
 
-## Plugins
+<a name="plugins"></a>
+## [Plugins](#plugins)
 
 ### [level-cbatch](https://github.com/kesla/level-cbatch)
 
@@ -95,7 +97,8 @@ Persists and query scuttlebutt documents in leveldb
 
 Triggers for levelup. Runs a job when a key changes.
 
-## Modules
+<a name="modules"></a>
+## [Modules](#modules)
 
 ### [level-encoding](https://github.com/Raynos/level-encoding)
 
@@ -107,4 +110,5 @@ The `db.writeStream()` interface factored out into a seperate module. Only requi
 `db.put()` and `db.batch()`. Useful to implement a levelup style interface or with
 [leveldown](https://github.com/rvagg/node-leveldown)
 
-## Tools
+<a name="tools"></a>
+## [Tools](#tools)
