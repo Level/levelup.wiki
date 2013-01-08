@@ -2,6 +2,7 @@
 
  - [databases]()
  - [plugins]()
+ - [modules]()
  - [tools]()
 
 ## Databases
@@ -9,6 +10,10 @@
 ### [levelup](https://github.com/rvagg/node-levelup)
 
 An awesome levelDB driver.
+
+### [leveldown](https://github.com/rvagg/node-leveldown)
+
+Just the C++ parts of levelup as their own lightweight module.
 
 ### [levelidb](https://github.com/Raynos/levelidb)
 
@@ -93,3 +98,9 @@ Persists and query scuttlebutt documents in leveldb
 ### [level-trigger](https://github.com/dominictarr/level-trigger)
 
 Triggers for levelup. Runs a job when a key changes.
+
+### [level-write-stream](https://github.com/Raynos/level-write-stream)
+
+The `db.writeStream()` interface factored out into a seperate module. Only requires
+`db.put()` and `db.batch()`. Useful to implement a levelup style interface or with
+[leveldown](https://github.com/rvagg/node-leveldown)
