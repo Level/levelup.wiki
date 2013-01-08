@@ -120,6 +120,7 @@ Implements the encoding logic of a levelup-style database interface.
 The `db.writeStream()` interface factored out into a seperate module. Only requires
 `db.put()` and `db.batch()`. Useful to implement a levelup style interface or with
 [leveldown](https://github.com/rvagg/node-leveldown)
+
 ### [range-bucket](https://github.com/dominictarr/range-bucket)
 
 Small module to define a range of keys to use a leveldb keys.
@@ -127,6 +128,10 @@ Small module to define a range of keys to use a leveldb keys.
 ### [range-index](https://github.com/kordon/range)
 
 Range indexes for leveldb
+
+### [level-session](https://github.com/rvagg/node-level-session)
+
+Framework-agnostic, LevelDB-backed web server session manager.
 
 <a name="tools"></a>
 ## [Tools](#tools)
