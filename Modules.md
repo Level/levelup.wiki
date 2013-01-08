@@ -114,6 +114,13 @@ The `db.writeStream()` interface factored out into a seperate module. Only requi
 `db.put()` and `db.batch()`. Useful to implement a levelup style interface or with
 [leveldown](https://github.com/rvagg/node-leveldown)
 
+### [map-reduce](https://github.com/dominictarr/map-reduce)
+
+A map reduce implementation on top of leveldb. Allows you to define a map reduce
+query that will run on top of your db.
+
+The map reduces are incremental, and you can query the results in real-time
+
 <a name="tools"></a>
 ## [Tools](#tools)
 
