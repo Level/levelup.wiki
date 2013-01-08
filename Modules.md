@@ -81,3 +81,15 @@ var stream = livefeed(db, { start: "foo:", end: "foo;" })
 
 Split your db up into multiple namespaces. Returns a levelup style db 
 object put every key is automatically namespaced.
+
+### [level-queue](https://github.com/dominictarr/level-queue)
+
+Queue plugin for levelup. Allows you to define worker jobs
+
+### [level-scuttlebutt](https://github.com/dominictarr/level-scuttlebutt#level-scuttlebutt)
+
+Persists and query scuttlebutt documents in leveldb
+
+### [level-trigger](https://github.com/dominictarr/level-trigger)
+
+Triggers for levelup. Runs a job when a key changes.
