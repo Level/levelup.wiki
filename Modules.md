@@ -1,9 +1,22 @@
 # Modules
 
+ - [databases]()
  - [plugins]()
  - [tools]()
 
-## Plugins
+## Databases
+
+### [levelup](https://github.com/rvagg/node-levelup)
+
+An awesome levelDB driver.
+
+### [levelidb](https://github.com/Raynos/levelidb)
+
+An implementation of the levelup API sitting in front of IndexedDB in browsers.
+
+### [indedexedup](https://github.com/ricardobeat/indexedup)
+
+Another implementation of the levelup API sitting in front of IndexedDB in browsers.
 
 ### [level-cache](https://github.com/Raynos/level-cache)
 
@@ -14,6 +27,8 @@ synchronous API which will return from the cache only.
 level-cache also doubles as in memory implementation of the levelup interface so that
 it can be used in unit tests or other situations where you want mocks.
 
+## Plugins
+
 ### [level-cbatch](https://github.com/kesla/level-cbatch)
 
 Provides a chainable API for `db.batch` 
@@ -23,4 +38,15 @@ db.cbatch()
     .put('foo', 'bar')
     .del('hello')
     .exec(callback)
+```
+
+### [level-delete-range](https://github.com/Raynos/level-delete-range)
+
+Delete a continuous range of keys on a leveldb.
+
+```js
+deleteRange(db, {
+    start: "foo:"
+    , end: "foo;"
+}, cb)
 ```
