@@ -24,6 +24,10 @@ An implementation of the levelup API sitting in front of IndexedDB in browsers.
 
 Another implementation of the levelup API sitting in front of IndexedDB in browsers.
 
+### [leveled](https://github.com/juliangruber/node-leveled)
+
+Alternative leveldb driver with a more performant API.
+
 ### [level-cache](https://github.com/Raynos/level-cache)
 
 A caching module you can place in front of a levelup database. It will cache a subset
