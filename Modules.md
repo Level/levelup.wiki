@@ -76,3 +76,8 @@ A live query of a range in leveldb. Returns a [streams2](https://github.com/isaa
 ```js
 var stream = livefeed(db, { start: "foo:", end: "foo;" })
 ```
+
+### [level-namespace](https://github.com/kesla/level-namespace)
+
+Split your db up into multiple namespaces. Returns a levelup style db 
+object put every key is automatically namespaced.
