@@ -56,10 +56,6 @@ deleteRange(db, {
 }, cb)
 ```
 
-### [level-encoding](https://github.com/Raynos/level-encoding)
-
-Implements the encoding logic of a levelup-style database interface.
-
 ### [level-hooks](https://github.com/dominictarr/level-hooks)
 
 Implements a hook mechanism that allows you to intercept put, delete
@@ -99,8 +95,16 @@ Persists and query scuttlebutt documents in leveldb
 
 Triggers for levelup. Runs a job when a key changes.
 
+## Modules
+
+### [level-encoding](https://github.com/Raynos/level-encoding)
+
+Implements the encoding logic of a levelup-style database interface.
+
 ### [level-write-stream](https://github.com/Raynos/level-write-stream)
 
 The `db.writeStream()` interface factored out into a seperate module. Only requires
 `db.put()` and `db.batch()`. Useful to implement a levelup style interface or with
 [leveldown](https://github.com/rvagg/node-leveldown)
+
+## Tools
