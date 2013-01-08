@@ -50,3 +50,16 @@ deleteRange(db, {
     , end: "foo;"
 }, cb)
 ```
+
+### [level-encoding](https://github.com/Raynos/level-encoding)
+
+Implements the encoding logic of a levelup-style database interface.
+
+### [level-hooks](https://github.com/dominictarr/level-hooks)
+
+Implements a hook mechanism that allows you to intercept put, delete
+and batch operations on a db. You can then turn those operations into
+batches.
+
+Useful if you want to turn a put into an atomic batch for say an automatic
+map operation.
