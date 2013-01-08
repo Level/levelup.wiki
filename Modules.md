@@ -63,3 +63,16 @@ batches.
 
 Useful if you want to turn a put into an atomic batch for say an automatic
 map operation.
+
+### [level-live-stream](https://github.com/dominictarr/level-live-stream)
+
+Like `db.readStream()` except it's live / tailable. i.e. instead of ending,
+it will stay open and stream changes to the database as they are inserted.
+
+### [level-livefeed](https://github.com/Raynos/level-livefeed)
+
+A live query of a range in leveldb. Returns a [streams2](https://github.com/isaacs/readable-stream) stream
+
+```js
+var stream = livefeed(db, { start: "foo:", end: "foo;" })
+```
