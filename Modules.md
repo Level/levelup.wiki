@@ -135,7 +135,7 @@ Framework-agnostic, LevelDB-backed web server session manager.
 
 ### [cursor](https://github.com/kordon/cursor)
 
-stream cursor
+stream cursor to iterate through a `readStream`/`keyStream`/`valueStream`. Ex: `db.readStream().pipe(cursor.all(function (e, data) {}))`
 
 <a name="tools"></a>
 ## [Tools](#tools)
