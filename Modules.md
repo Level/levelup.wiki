@@ -133,6 +133,10 @@ Range indexes for leveldb
 
 Framework-agnostic, LevelDB-backed web server session manager.
 
+### [cursor](https://github.com/kordon/cursor)
+
+stream cursor
+
 <a name="tools"></a>
 ## [Tools](#tools)
 
