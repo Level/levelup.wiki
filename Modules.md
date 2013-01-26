@@ -111,6 +111,10 @@ The map reduces are incremental, and you can query the results in real-time
 <a name="modules"></a>
 ## [Modules](#modules)
 
+### [inverted-index](https://github.com/kordon/inverted)
+
+Inverted index built upon levelup
+
 ### [level-encoding](https://github.com/Raynos/level-encoding)
 
 Implements the encoding logic of a levelup-style database interface.
