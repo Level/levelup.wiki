@@ -28,6 +28,11 @@ The plugin *may* add a property to `db` with the same name as the plugin.
 The plugin *must* check whether it is already added, and not add itself twice.
 The plugin *may* add any other plugins it depends on - (which will check they are not there already)
 
+>I would never normally just patch someone elses module like this.
+>The reason I did it like this is because most of these modules insert data, with a prefix.
+>Each module uses it's own prefix, if two tried to use the same prefix, things would probably break.
+>If there was a cleaner way to separate the data, (see namespaces suggestion, below) then it could work like >this `var hooks = require('level-hooks')(db)`
+
 `level-hooks` is a little bit more naughty than that, as I will describe shortly.
 
 ### Architecture
