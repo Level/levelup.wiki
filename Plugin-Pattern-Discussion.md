@@ -88,4 +88,65 @@ I think now, that since all the modules use range-bucket, it should be handled d
 The basic feature set provided by leveldb is great, but to build applications we need more than just get/set
 if you have a map-reduce, or something, you want that to reliably update when I insert new data, without having to manually trigger map-reduce when I do a `put`.
 
-Say every time we insert a doc with a certain prefix into the db we want to generate transformations of that doc, and save them elsewhere in the db (for easy retrieval, as part of a range for a particular query) 
+Say every time we insert a doc within a certain range we want to generate transformations of that doc, and save them elsewhere in the db (for easy retrieval, as part of a range for a particular query) 
+
+This operation is probably asynchronous - so, what if the process crashes when it's half done?
+
+If the source data is saved, but the transformed data is not, we need to know that the transformed data will eventually be saved - else, our data will be inconsistent - some data won't have it's transformation.
+
+So, there is a very simple way to do this - use `db.hooks.pre` to intercept a `put`, and then use db.queue to add a job for the transformation - this put is turned into a batch, that inserts both the original put - and the job to transform it. After the put & job is successfully saved, the job is started, when the job is finished, the job is deleted.
+
+If the process crashes before it's the job & put is saved, then neither will be saved, so the data base is consistent. If the process crashes before the job is finished, then the job will still be in the database, and the job will be restarted when the process restarts, and _then_ deleted eventually.
+
+In some situations, it's possible that the same job is run twice. (like if the job completes successfully, but crashes before the job is deleted, and is then rerun) It is necessary that the job is idempotent, but most jobs you might need to do (like map-reduce) are idempotent.
+
+If there is a bug, and the job _causes_ a crash, then the job will run over and over. Make sure jobs do not crash, use `try {...} catch (err) {...}` etc, jobs need to be as liberal as possible. Unlike couchdb/mongo it's possible to console.log from inside a map-reduce, so you can easily find errors, and debug.
+
+`level-queue` and `level-hooks` are combined into [level-trigger](https://github.com/dominictarr/level-trigger)
+which allows you to conveniently trigger an job from an insert.
+
+Essentially, it just adds a record into the database (with a specific prefix, and some content - which may be the originating key, or something) under a safe prefix, and then checks if there is anything lingering in that prefix when the db reloads, and re-executes the job.
+
+### TODO
+
+Plugins I want to write but havn't written yet.
+
+#### conditional update / merge
+
+I want a plugin that intercepts a put, and reads the current value, compares it with the new value
+
+``` js
+var merge = require('level-merge')
+merge(db, function (value /*new value*/, _value /*old value*/) {
+  //there was no old value, insert.
+  //(could also check if current user is allowed to insert this here)
+  if(!_value) return value
+  if(isConcurrent(_value.version, value.timestamp))
+    throw new Error('concurrent update') //enforce arbitrary versioning systems 
+
+  //merge values?
+  return merge(value, _value)
+})
+```
+
+This could be used to build all sorts of cool features, enforce arbitrary versioning patterns,
+(which would be necessary for master-master replication), create arbitrary permission systems, etc.
+
+This would require an async pre hook. (my current pre hook is only sync)
+
+## Remarks
+
+This stuff all basically works, but I don't really think it's ideal, here are some ideas.
+
+### Ideas
+
+* Build prefixing in some how, maybe you go `_db = db.namespace('prefix')` 
+  and it `_db` has the exact same api, but everything will be saved with a prefix.
+  This will make getting the prefix stuff right much easier, and should mean that you don't need to patch the db object, you can create a namespaced db, and give it to the plugin, which could then use it without prefixing. This could be great - because it means you some stuff - like the map-reduce instance in an entirely separate db, which could be handy for scaling, etc. The tricky part is that I would need it to support atomically inserting into multiple name spaces.
+
+* Probably need to add hooks into levelup it self, they can be used in a whole bunch of ways,
+  and for a whole bunch of things - trying to do this different ways could cause problems.
+
+# Request For Comment
+
+Thanks!
