@@ -3,7 +3,7 @@
 I've built a bunch of modules for extending levelup, supporting job queues, map-reduce,
 live-streams (think `tail -f`), and scuttlebutt.
 
-### Disclaimer
+## Disclaimer
 
 I've taken care make things as flexible as possible, and to not abuse levelup.
 However, sometimes I have gone slightly further than a polite module user might.
@@ -14,7 +14,7 @@ This was entered with the spirit of experimentation, being much faster than maki
 And I did not want to include my experimentations in the main project, incase they got stuck there,
 but turned out not to be such a good idea.
 
-### Plugin Contract
+## Plugin Contract
 
 Each module is installed by passing a database instance to it.
 
@@ -35,7 +35,7 @@ The plugin *may* add any other plugins it depends on - (which will check they ar
 
 `level-hooks` is a little bit more naughty than that, as I will describe shortly.
 
-### Architecture
+## Architecture
 
 How all my plugins fit together.
 
@@ -44,7 +44,7 @@ All the features are based on 3 important modules
 * [level-queue](https://github.com/dominictarr/level-queue)
 * [range-bucket](https://github.com/dominictarr/range-bucket)
 
-#### hooks
+### hooks
 hooks allows you to intercept `put`, `del`, and `batch`.
 with `pre` you get the transaction before it goes to the database,
 and you have the chance to change it - say adding something to the batch.
@@ -60,7 +60,7 @@ db.hooks.post(function (item) {
 })
 ```
 
-#### range-bucket
+### range-bucket
 
 `range-bucket` is not a levelup plugin, but is just a module on it's own.
 It's used to generate keys that will have certain sorting properties.
@@ -141,11 +141,11 @@ which allows you to conveniently trigger an job from an insert.
 
 Essentially, it just adds a record into the database (with a specific prefix, and some content - which may be the originating key, or something) under a safe prefix, and then checks if there is anything lingering in that prefix when the db reloads, and re-executes the job.
 
-### TODO
+## TODO
 
 Plugins I want to write but havn't written yet.
 
-#### conditional update / merge
+### conditional update / merge
 
 I want a plugin that intercepts a put, and reads the current value, compares it with the new value
 
@@ -172,7 +172,7 @@ This would require an async pre hook. (my current pre hook is only sync)
 
 This stuff all basically works, but I don't really think it's ideal, here are some ideas.
 
-### Ideas
+## Ideas
 
 * Build prefixing in some how, maybe you go `_db = db.namespace('prefix')` 
   and it `_db` has the exact same api, but everything will be saved with a prefix.
@@ -181,6 +181,6 @@ This stuff all basically works, but I don't really think it's ideal, here are so
 * Probably need to add hooks into levelup it self, they can be used in a whole bunch of ways,
   and for a whole bunch of things - trying to do this different ways could cause problems.
 
-# Request For Comment
+## Request For Comment
 
 Thanks!
