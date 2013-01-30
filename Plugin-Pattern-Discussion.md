@@ -88,6 +88,35 @@ All my plugins that insert data use range-bucket, prefixing anything they insert
 
 I think now, that since all the modules use range-bucket, it should be handled differently - maybe it should be built into the way that plugins work - but more on that later.
 
+#### Nested Prefixes.
+
+The map-reduce modules (level-map, level-reduce, and level-view-stream) all need to understand nested prefixes, which is used to implement group-by style aggregation queries.
+
+Example, see the [street-food example](https://github.com/dominictarr/map-reduce#complex-aggregations) in map-reduce. The map stage stores values with prefixes like `[country, region, city]` and these are aggregated, via reduce down to smaller groups `[country, region]`, `[country]`, and `[]`. 
+To do a reduce, I need to query a group of data, to calculate the aggregation for a particular country, I feed all the regions into a reduce and then save it into a higher level group, triggering the next reduce stage.
+(like, `reduce(readRange([country,*])) -> put([country])` 
+
+It is necessary to be able to request `[country, *]` and get `[country, north], [country, south], ...`
+but NOT get levels under a particular region (like `[country, north, smalltown]`)
+
+There may be other ways to implement this, but I generate keys like this:
+`var key = [length].concat(keyArray).join('\x00')` which creates a null separated key.
+(does not support null chars within a key - escaping breaks ordering, so this is better than escaping)
+
+This makes it possible to query keys with multiple wildcards also, like [country, *, *]
+it's just like 
+
+``` js
+db.readStream({
+  start: '\xFFMAPPED\xFF3\x00newzealand\x00', 
+  end: '\xFFMAPPED\xFF3\x00newzealand\x00\xFF'
+})
+//not EXACTLY how map-reduce works, consider this pseudocode.
+```
+Which will get everything 3 levels deep under New Zealand, in the MAPPED prefix, for example.
+
+This is only used by the map-reduce modules, so could probably be refactored out.
+
 ### queue / trigger
 
 The basic feature set provided by leveldb is great, but to build applications we need more than just get/set
