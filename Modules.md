@@ -129,6 +129,10 @@ The `db.writeStream()` interface factored out into a seperate module. Only requi
 
 Small module to define a range of keys to use a leveldb keys.
 
+### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
+
+Replicate from couchdb to leveldb.
+
 ### [range-index](https://github.com/kordon/range)
 
 Range indexes for leveldb
