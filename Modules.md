@@ -108,6 +108,12 @@ query that will run on top of your db.
 
 The map reduces are incremental, and you can query the results in real-time
 
+### [level-map-merge](https://github.com/dominictarr/level-map-merge)
+
+Like a map-reduce but simpler. Has a batch component that runs periodically,
+and a real-time component that fills in the gaps. Good for generating
+inverted indexes.
+
 <a name="modules"></a>
 ## [Modules](#modules)
 
