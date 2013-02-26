@@ -151,6 +151,14 @@ Framework-agnostic, LevelDB-backed web server session manager.
 
 stream cursor to iterate through a `readStream`/`keyStream`/`valueStream`. Ex: `db.readStream().pipe(cursor.all(function (e, data) {}))`
 
+### [multilevel](https://github.com/juliangruber/multilevel)
+
+Expose a levelDB over the network.
+
+### [multilevel-http](https://github.com/juliangruber/multilevel-http)
+
+Access a leveldb instance from multiple processes via HTTP.
+
 <a name="tools"></a>
 ## [Tools](#tools)
 
