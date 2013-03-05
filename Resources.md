@@ -6,7 +6,6 @@
 <a name="tutorials"></a>
 ## [Tutorials](#tutorials)
 
-### [foo](https://github.com/rvagg/node-levelup)
 
 <a name="articles"></a>
 ## [Articles](#articles)
