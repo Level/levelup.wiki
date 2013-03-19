@@ -114,6 +114,12 @@ Like a map-reduce but simpler. Has a batch component that runs periodically,
 and a real-time component that fills in the gaps. Good for generating
 inverted indexes.
 
+### [level-range](https://github.com/juliangruber/level-range)
+
+Find all K/V-pairs prefixed by a certain key.
+
+`range(db, 'bucket:%s:', 'bucket-name').pipe(...)`
+
 <a name="modules"></a>
 ## [Modules](#modules)
 
