@@ -120,6 +120,10 @@ Find all K/V-pairs prefixed by a certain key.
 
 `range(db, 'bucket:%s:', 'bucket-name').pipe(...)`
 
+### [level-store](https://github.com/juliangruber/level-store)
+
+A streaming storage engine based on LevelDB.
+
 <a name="modules"></a>
 ## [Modules](#modules)
 
