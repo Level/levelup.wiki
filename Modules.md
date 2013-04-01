@@ -124,6 +124,11 @@ Find all K/V-pairs prefixed by a certain key.
 
 A streaming storage engine based on LevelDB.
 
+### [level-updater](https://github.com/hughsk/level-updater)
+
+Update keys without overlapping changes - makes it possible to
+implement an "atomic" incrementer, JSON merger, etc.
+
 <a name="modules"></a>
 ## [Modules](#modules)
 
