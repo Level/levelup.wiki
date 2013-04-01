@@ -129,6 +129,10 @@ A streaming storage engine based on LevelDB.
 Update keys without overlapping changes - makes it possible to
 implement an "atomic" incrementer, JSON merger, etc.
 
+### [level-schedule](https://github.com/juliangruber/level-schedule)
+
+A durable job scheduler.
+
 <a name="modules"></a>
 ## [Modules](#modules)
 
