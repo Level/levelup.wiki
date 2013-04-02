@@ -10,7 +10,7 @@
 
 ### [levelup](https://github.com/rvagg/node-levelup)
 
-An awesome levelDB driver.
+An awesomodulme levelDB driver.
 
 ### [leveldown](https://github.com/rvagg/node-leveldown)
 
@@ -132,6 +132,10 @@ implement an "atomic" incrementer, JSON merger, etc.
 ### [level-schedule](https://github.com/juliangruber/level-schedule)
 
 A durable job scheduler.
+
+### [level-capped](https://github.com/juliangruber/level-capped)
+
+Capped collections.
 
 <a name="modules"></a>
 ## [Modules](#modules)
