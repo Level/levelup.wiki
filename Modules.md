@@ -97,6 +97,10 @@ Queue plugin for levelup. Allows you to define worker jobs
 
 Persists and query scuttlebutt documents in leveldb
 
+### [level-stay](https://github.com/juliangruber/level-stay)
+
+An alternative approach to storing scuttlebutts in LevelDB.
+
 ### [level-trigger](https://github.com/dominictarr/level-trigger)
 
 Triggers for levelup. Runs a job when a key changes.
