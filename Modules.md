@@ -166,6 +166,10 @@ Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiples 
   db.del([ 'foo', 'boom', 'whoa', 'wha' ], function (err) { /* .. */ })
 ```
 
+### [level-master](https://github.com/dominictarr/level-master)
+
+Master-Slave replication for levelup.
+
 <a name="modules"></a>
 ## [Modules](#modules)
 
