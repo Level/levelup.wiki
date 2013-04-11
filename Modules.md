@@ -62,7 +62,15 @@ deleteRange(db, {
 }, cb)
 ```
 
+### [level-sublevel](https://github.com/dominictarr/level-sublevel)
+
+Adds ability to create subsections that present the same API as levelup,
+but only write/read to a prefixed section of the key-space.
+Each section also has `level-hooks` installed.
+
 ### [level-hooks](https://github.com/dominictarr/level-hooks)
+
+*recommended: use level-sublevel instead*
 
 Implements a hook mechanism that allows you to intercept put, delete
 and batch operations on a db. You can then turn those operations into
@@ -89,10 +97,6 @@ var stream = livefeed(db, { start: "foo:", end: "foo;" })
 Split your db up into multiple namespaces. Returns a levelup style db 
 object put every key is automatically namespaced.
 
-### [level-queue](https://github.com/dominictarr/level-queue)
-
-Queue plugin for levelup. Allows you to define worker jobs
-
 ### [level-scuttlebutt](https://github.com/dominictarr/level-scuttlebutt#level-scuttlebutt)
 
 Persists and query scuttlebutt documents in leveldb
@@ -103,7 +107,8 @@ An alternative approach to storing scuttlebutts in LevelDB.
 
 ### [level-trigger](https://github.com/dominictarr/level-trigger)
 
-Triggers for levelup. Runs a job when a key changes.
+Triggers for levelup. Runs an async job when a key changes.
+All jobs will eventually run, even across restarts!
 
 ### [map-reduce](https://github.com/dominictarr/map-reduce)
 
@@ -117,6 +122,10 @@ The map reduces are incremental, and you can query the results in real-time
 Like a map-reduce but simpler. Has a batch component that runs periodically,
 and a real-time component that fills in the gaps. Good for generating
 inverted indexes.
+
+### [level-inverted-index](https://github.com/dominictarr/level-inverted-index)
+
+Create an inverted index for full-text search.
 
 ### [level-range](https://github.com/juliangruber/level-range)
 
@@ -174,6 +183,10 @@ The `db.writeStream()` interface factored out into a seperate module. Only requi
 `db.put()` and `db.batch()`. Useful to implement a levelup style interface or with
 [leveldown](https://github.com/rvagg/node-leveldown)
 
+### [string-range](https://github.com/dominictarr/string-range)
+
+Manipulate string ranges for `db.createReadStream` 
+
 ### [range-bucket](https://github.com/dominictarr/range-bucket)
 
 Small module to define a range of keys to use a leveldb keys.
@@ -189,6 +202,11 @@ Range indexes for leveldb
 ### [level-session](https://github.com/rvagg/node-level-session)
 
 Framework-agnostic, LevelDB-backed web server session manager.
+
+### [pull-level](https://github.com/dominictarr/pull-stream)
+
+[pull-stream](https://github.com/dominictarr/pull-stream) interface to leveldb.
+(implement read streams, write streams, and realtime (tail/live) reads)
 
 ### [cursor](https://github.com/kordon/cursor)
 
