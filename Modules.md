@@ -141,6 +141,10 @@ A durable job scheduler.
 
 Capped collections.
 
+### [level-mapped-index](https://github.com/rvagg/node-level-mapped-index)
+
+Indexes for LevelUP built on [map-reduce](https://github.com/dominictarr/map-reduce). Uses a custom indexing function for each index to parse and record index values for each entry. Provides `getBy(index, value, function (err, value, keys) {})` and `createIndexedStream(index, value)` methods on your LevelUP instance which return lists of the original entries indexed for those index/value combinations.
+
 <a name="modules"></a>
 ## [Modules](#modules)
 
@@ -185,10 +189,6 @@ Expose a levelDB over the network.
 ### [multilevel-http](https://github.com/juliangruber/multilevel-http)
 
 Access a leveldb instance from multiple processes via HTTP.
-
-### [level-mapped-index](https://github.com/rvagg/node-level-mapped-index)
-
-Indexes for LevelUP built on [map-reduce](https://github.com/dominictarr/map-reduce). Uses a custom indexing function for each index to parse and record index values for each entry. Provides `getBy(index, value, function (err, value, keys) {})` and `createIndexedStream(index, value)` methods on your LevelUP instance which return lists of the original entries indexed for those index/value combinations.
 
 <a name="tools"></a>
 ## [Tools](#tools)
