@@ -174,12 +174,12 @@ Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiples 
 Master-Slave replication for levelup.
 
 <a name="modules"></a>
-## [Modules](#modules)
-
 
 ### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
 
 Replicate from couchdb to leveldb.
+
+## [Modules](#modules)
 
 ### [inverted-index](https://github.com/kordon/inverted)
 
