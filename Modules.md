@@ -5,6 +5,9 @@
  - [modules](#modules)
  - [tools](#tools)
 
+If your npm module extends the database is some way, it's a plugin,
+but if you only pass the database to it, then it's a module.
+
 <a name="database"></a>
 ## [Databases](#databases)
 
@@ -173,6 +176,11 @@ Master-Slave replication for levelup.
 <a name="modules"></a>
 ## [Modules](#modules)
 
+
+### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
+
+Replicate from couchdb to leveldb.
+
 ### [inverted-index](https://github.com/kordon/inverted)
 
 Inverted index built upon levelup
@@ -194,10 +202,6 @@ Manipulate string ranges for `db.createReadStream`
 ### [range-bucket](https://github.com/dominictarr/range-bucket)
 
 Small module to define a range of keys to use a leveldb keys.
-
-### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
-
-Replicate from couchdb to leveldb.
 
 ### [range-index](https://github.com/kordon/range)
 
