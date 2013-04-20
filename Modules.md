@@ -157,7 +157,7 @@ Capped collections.
 
 Indexes for LevelUP built on [map-reduce](https://github.com/dominictarr/map-reduce). Uses a custom indexing function for each index to parse and record index values for each entry. Provides `getBy(index, value, function (err, data) {})` and `createIndexedStream(index, value)` methods on your LevelUP instance which return lists of the original entries indexed for those index/value combinations.
 
-### [level-multiply](https://github.com/rvagg/node-level-multiply)
+### [Level-Multiply](https://github.com/rvagg/node-level-multiply)
 
 Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiples keys & values:
 
@@ -172,6 +172,10 @@ Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiples 
 ### [level-master](https://github.com/dominictarr/level-master)
 
 Master-Slave replication for levelup.
+
+### [Level TTL](https://github.com/rvagg/node-level-ttl)
+
+Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries will be automatically cleared after the specified number of milliseconds.
 
 <a name="modules"></a>
 
