@@ -40,6 +40,10 @@ synchronous API which will return from the cache only.
 level-cache also doubles as in memory implementation of the levelup interface so that
 it can be used in unit tests or other situations where you want mocks.
 
+### [levelgraph](https://github.com/mcollina/node-levelgraph)
+
+A Graph database built on top of levelup with pattern-matching and join support.
+
 <a name="plugins"></a>
 ## [Plugins](#plugins)
 
