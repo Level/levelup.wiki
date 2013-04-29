@@ -185,11 +185,17 @@ Master-Slave replication for levelup.
 
 Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries will be automatically cleared after the specified number of milliseconds.
 
-<a name="modules"></a>
-
 ### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
 
 Replicate from couchdb to leveldb.
+
+### [level-autotable](https://github.com/santoshrajan/levelup-autotable)
+
+Auto incrementing keys.  
+Read, write, delete fields in a record individually.  
+Read, write, delete records.  
+
+<a name="modules"></a>
 
 ## [Modules](#modules)
 
