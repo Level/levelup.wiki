@@ -23,6 +23,10 @@ Just the C++ parts of levelup as their own lightweight module.
 
 An implementation of the levelup API sitting in front of IndexedDB in browsers.
 
+### [leveldown-gap](https://github.com/No9/node-leveldown-gap)
+
+An implementation of the [abstract leveldown framework](https://github.com/rvagg/node-abstract-leveldown) that utilises [localStorage in phonegap applications](http://docs.phonegap.com/en/1.2.0/phonegap_storage_storage.md.html). Supports Android iOS and Blackberry.  
+
 ### [indedexedup](https://github.com/ricardobeat/indexedup)
 
 Another implementation of the levelup API sitting in front of IndexedDB in browsers.
