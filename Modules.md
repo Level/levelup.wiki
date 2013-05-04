@@ -19,9 +19,9 @@ An awesomodulme levelDB driver.
 
 Just the C++ parts of levelup as their own lightweight module.
 
-### [levelidb](https://github.com/Raynos/levelidb)
+### [level.js](https://github.com/maxogden/level.js)
 
-An implementation of the levelup API sitting in front of IndexedDB in browsers.
+An implementation of the leveldown API sitting in front of IndexedDB in browsers.
 
 ### [leveldown-gap](https://github.com/No9/node-leveldown-gap)
 
