@@ -48,7 +48,7 @@ it can be used in unit tests or other situations where you want mocks.
 
 A Graph database built on top of levelup with pattern-matching and join support.
 
-### [MemDOWN](https://github.com/maxogden/level.js)
+### [MemDOWN](https://github.com/rvagg/node-memdown)
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
 
