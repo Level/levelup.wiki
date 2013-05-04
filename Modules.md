@@ -1,9 +1,9 @@
 # Modules
 
- - [databases](#databases)
- - [plugins](#plugins)
- - [modules](#modules)
- - [tools](#tools)
+ - **[Databases](#databases)**
+ - **[Plugins](#plugins)**
+ - **[Modules](#modules)**
+ - **[Tools](#tools)**
 
 If your npm module extends the database is some way, it's a plugin,
 but if you only pass the database to it, then it's a module.
