@@ -21,11 +21,11 @@ A pure C++ LevelDB binding, exposing raw LevelDB operations.
 
 ### [level.js](https://github.com/maxogden/level.js)
 
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) sitting in front of IndexedDB in browsers.
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) sitting in front of IndexedDB in browsers. Can be used as an alternative backend to LevelUP.
 
 ### [leveldown-gap](https://github.com/No9/node-leveldown-gap)
 
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilises [localStorage in phonegap applications](http://docs.phonegap.com/en/1.2.0/phonegap_storage_storage.md.html). Supports Android iOS and Blackberry.  
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilises [localStorage in phonegap applications](http://docs.phonegap.com/en/1.2.0/phonegap_storage_storage.md.html). Supports Android iOS and Blackberry. Can be used as an alternative backend to LevelUP.  
 
 ### [indedexedup](https://github.com/ricardobeat/indexedup)
 
@@ -47,6 +47,10 @@ it can be used in unit tests or other situations where you want mocks.
 ### [levelgraph](https://github.com/mcollina/node-levelgraph)
 
 A Graph database built on top of levelup with pattern-matching and join support.
+
+### [MemDOWN](https://github.com/maxogden/level.js)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
 
 <a name="plugins"></a>
 ## [Plugins](#plugins)
