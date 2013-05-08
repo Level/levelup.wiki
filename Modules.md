@@ -29,11 +29,11 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 ### [indedexedup](https://github.com/ricardobeat/indexedup)
 
-Another implementation of the levelup API sitting in front of IndexedDB in browsers.
+Another implementation of the LevelUP API sitting in front of IndexedDB in browsers.
 
 ### [leveled](https://github.com/juliangruber/node-leveled)
 
-Alternative leveldb driver with a more performant API.
+Alternative LevelDB driver with a more performant API.
 
 ### [level-cache](https://github.com/Raynos/level-cache)
 
@@ -41,12 +41,12 @@ A caching module you can place in front of a levelup database. It will cache a s
 of the database in an in-memory LRU cache based on configuration. It has an optional
 synchronous API which will return from the cache only.
 
-level-cache also doubles as in memory implementation of the levelup interface so that
+level-cache also doubles as in memory implementation of the LevelUP interface so that
 it can be used in unit tests or other situations where you want mocks.
 
 ### [levelgraph](https://github.com/mcollina/node-levelgraph)
 
-A Graph database built on top of levelup with pattern-matching and join support.
+A Graph database built on top of LevelUP with pattern-matching and join support.
 
 ### [MemDOWN](https://github.com/rvagg/node-memdown)
 
@@ -57,7 +57,7 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 ### [level-cbatch](https://github.com/kesla/level-cbatch)
 
-Provides a chainable API for `db.batch` 
+Provides a chainable API for `db.batch()` 
 
 ```js
 db.cbatch()
@@ -68,7 +68,7 @@ db.cbatch()
 
 ### [level-delete-range](https://github.com/Raynos/level-delete-range)
 
-Delete a continuous range of keys on a leveldb.
+Delete a continuous range of keys on a LevelDB.
 
 ```js
 deleteRange(db, {
@@ -79,7 +79,7 @@ deleteRange(db, {
 
 ### [level-sublevel](https://github.com/dominictarr/level-sublevel)
 
-Adds ability to create subsections that present the same API as levelup,
+Adds ability to create subsections that present the same API as LevelUP,
 but only write/read to a prefixed section of the key-space.
 Each section also has `level-hooks` installed.
 
@@ -96,12 +96,12 @@ map operation.
 
 ### [level-live-stream](https://github.com/dominictarr/level-live-stream)
 
-Like `db.readStream()` except it's live / tailable. i.e. instead of ending,
+Like `db.createReadStream()` except it's live / tailable. i.e. instead of ending,
 it will stay open and stream changes to the database as they are inserted.
 
 ### [level-livefeed](https://github.com/Raynos/level-livefeed)
 
-A live query of a range in leveldb. Returns a [streams2](https://github.com/isaacs/readable-stream) stream
+A live query of a range in LevelDB. Returns a [streams2](https://github.com/isaacs/readable-stream) stream
 
 ```js
 var stream = livefeed(db, { start: "foo:", end: "foo;" })
@@ -109,12 +109,12 @@ var stream = livefeed(db, { start: "foo:", end: "foo;" })
 
 ### [level-namespace](https://github.com/kesla/level-namespace)
 
-Split your db up into multiple namespaces. Returns a levelup style db 
+Split your db up into multiple namespaces. Returns a LevelUP style db 
 object put every key is automatically namespaced.
 
 ### [level-scuttlebutt](https://github.com/dominictarr/level-scuttlebutt#level-scuttlebutt)
 
-Persists and query scuttlebutt documents in leveldb
+Persists and query scuttlebutt documents in LevelDB.
 
 ### [level-stay](https://github.com/juliangruber/level-stay)
 
@@ -122,12 +122,12 @@ An alternative approach to storing scuttlebutts in LevelDB.
 
 ### [level-trigger](https://github.com/dominictarr/level-trigger)
 
-Triggers for levelup. Runs an async job when a key changes.
+Triggers for LevelUP. Runs an async job when a key changes.
 All jobs will eventually run, even across restarts!
 
 ### [map-reduce](https://github.com/dominictarr/map-reduce)
 
-A map reduce implementation on top of leveldb. Allows you to define a map reduce
+A map reduce implementation on top of LevelDB. Allows you to define a map reduce
 query that will run on top of your db.
 
 The map reduces are incremental, and you can query the results in real-time
@@ -183,7 +183,7 @@ Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiples 
 
 ### [level-master](https://github.com/dominictarr/level-master)
 
-Master-Slave replication for levelup.
+Master-Slave replication for LevelUP.
 
 ### [Level TTL](https://github.com/rvagg/node-level-ttl)
 
@@ -191,11 +191,11 @@ Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries 
 
 ### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
 
-Replicate from couchdb to leveldb.
+Replicate from CouchDB to LevelDB.
 
 ### [level-autotable](https://github.com/santoshrajan/levelup-autotable)
 
-Auto incrementing keys.  
+Auto incrementing keys.
 Read, write, delete fields in a record individually.  
 Read, write, delete records.  
 
@@ -205,29 +205,29 @@ Read, write, delete records.
 
 ### [inverted-index](https://github.com/kordon/inverted)
 
-Inverted index built upon levelup
+Inverted index built upon LevelUP
 
 ### [level-encoding](https://github.com/Raynos/level-encoding)
 
-Implements the encoding logic of a levelup-style database interface.
+Implements the encoding logic of a LevelUP-style database interface.
 
 ### [level-write-stream](https://github.com/Raynos/level-write-stream)
 
-The `db.writeStream()` interface factored out into a seperate module. Only requires
-`db.put()` and `db.batch()`. Useful to implement a levelup style interface or with
+The `db.createWriteStream()` interface factored out into a separate module. Only requires
+`db.put()` and `db.batch()`. Useful to implement a LevelUP style interface or with
 [leveldown](https://github.com/rvagg/node-leveldown)
 
 ### [string-range](https://github.com/dominictarr/string-range)
 
-Manipulate string ranges for `db.createReadStream` 
+Manipulate string ranges for `db.createReadStream()` 
 
 ### [range-bucket](https://github.com/dominictarr/range-bucket)
 
-Small module to define a range of keys to use a leveldb keys.
+Small module to define a range of keys to use a LevelDB keys.
 
 ### [range-index](https://github.com/kordon/range)
 
-Range indexes for leveldb
+Range indexes for LevelDB
 
 ### [level-session](https://github.com/rvagg/node-level-session)
 
@@ -235,24 +235,28 @@ Framework-agnostic, LevelDB-backed web server session manager.
 
 ### [pull-level](https://github.com/dominictarr/pull-stream)
 
-[pull-stream](https://github.com/dominictarr/pull-stream) interface to leveldb.
+[pull-stream](https://github.com/dominictarr/pull-stream) interface to LevelDB.
 (implement read streams, write streams, and realtime (tail/live) reads)
 
 ### [cursor](https://github.com/kordon/cursor)
 
-stream cursor to iterate through a `readStream`/`keyStream`/`valueStream`. Ex: `db.readStream().pipe(cursor.all(function (e, data) {}))`
+stream cursor to iterate through a ReadStream / KeyStream / ValueStream. e.g. `db.createReadStream().pipe(cursor.all(function (e, data) {}))`
 
 ### [multilevel](https://github.com/juliangruber/multilevel)
 
-Expose a levelDB over the network.
+Expose a LevelDB over the network.
 
 ### [multilevel-http](https://github.com/juliangruber/multilevel-http)
 
-Access a leveldb instance from multiple processes via HTTP.
+Access a LevelDB instance from multiple processes via HTTP.
 
 <a name="tools"></a>
 ## [Tools](#tools)
 
 ### [lev](https://github.com/hij1nx/lev)
 
-A CLI REPL interface for leveldb. Useful for exploring your leveldbs.
+A CLI REPL interface for LevelDB. Useful for exploring your LevelDB stores.
+
+### [levelweb](https://github.com/hij1nx/levelweb)
+
+A LevelDB GUI. Includes simple data visualization tools.
