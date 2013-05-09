@@ -27,7 +27,7 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilises [localStorage in phonegap applications](http://docs.phonegap.com/en/1.2.0/phonegap_storage_storage.md.html). Supports Android iOS and Blackberry. Can be used as an alternative backend to LevelUP.  
 
-### [indedexedup](https://github.com/ricardobeat/indexedup)
+### [indexedup](https://github.com/ricardobeat/indexedup)
 
 Another implementation of the LevelUP API sitting in front of IndexedDB in browsers.
 
@@ -260,3 +260,7 @@ A CLI REPL interface for LevelDB. Useful for exploring your LevelDB stores.
 ### [levelweb](https://github.com/hij1nx/levelweb)
 
 A LevelDB GUI. Includes simple data visualization tools.
+
+### [levelhud](https://github.com/ricardobeat/levelhud)
+
+LevelDB GUI with an interactive console.
