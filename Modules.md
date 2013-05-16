@@ -250,6 +250,10 @@ Expose a LevelDB over the network.
 
 Access a LevelDB instance from multiple processes via HTTP.
 
+### [suckit](https://github.com/deoxxa/suckit)
+
+Stream data into LevelDB via [level-store](https://github.com/juliangruber/level-store) over HTTP.
+
 <a name="tools"></a>
 ## [Tools](#tools)
 
