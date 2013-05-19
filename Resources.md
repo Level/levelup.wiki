@@ -39,6 +39,14 @@ On using [level-sublevel](https://github.com/dominictarr/level-sublevel) to achi
 <a name="presentations"></a>
 ## Presentations
 
+### [JavaScript Databases!?](http://www.youtube.com/watch?v=FDDpEBRGdew)
+
+On building databases with JavaScript, some focus on LevelDB, by [Max Ogden](http://github.com/maxogden/) @ [LXJS 2012](http://2012.lxjs.org)
+
 ### [LevelDB](http://r.va.gg/presentations/nodejsdub/)
 
 An set of slides introducing LevelDB, how it works and how it can be used in Node.js, by [@rvagg](https://github.com/rvagg) @ [Node.js Dublin](http://www.nodejsdublin.com/)
+
+### [LevelDB and Node Sitting in a Tree](http://r.va.gg/presentations/node.ninjas/)
+
+A set of slides introducing LevelDB, LevelUP and its extensions ecosystem, introductory level, by [@rvagg](https://github.com/rvagg) @ [Sydney Node.ninjas)(http://www.meetup.com/sydney-node-ninjas/)
