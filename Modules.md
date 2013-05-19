@@ -152,6 +152,10 @@ Find all K/V-pairs prefixed by a certain key.
 
 A streaming storage engine based on LevelDB.
 
+### [level-static](https://github.com/dominictarr/level-static)
+
+Use LevelDB as a static file server.
+
 ### [level-updater](https://github.com/hughsk/level-updater)
 
 Update keys without overlapping changes - makes it possible to
