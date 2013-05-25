@@ -67,7 +67,7 @@ It's used to generate keys that will have certain sorting properties.
 `levelup.readStream({start: s, end: e})` streams all keys between `s`,
 and `e` *inclusive*.
 
-Keys are sorted lexiographically. leveldb does support a custom sort,
+Keys are sorted lexicographically. leveldb does support a custom sort,
 but it must be configured into the database at compile time, and written in C.
 
 For all intents an purposes - keys in levelup are lexicographically sorted,
@@ -78,9 +78,9 @@ However, it's very useful to be able to partition some set of documents into a p
 Basically, "lexicographically sorted" means sorted by the initial-bytes in the key.
 two keys are compared from the start, until one has a byte that is different to the other's byte at that position.
 
-So, there are two particullarity important byte values here - null  `'\x00'`, and "LATIN SMALL LETTER Y WITH DIAERESIS" `'\xff'`  http://www.utf8-chartable.de/
+So, there are two particularity important byte values here - null  `'\x00'`, and "LATIN SMALL LETTER Y WITH DIAERESIS" `'\xff'`  http://www.utf8-chartable.de/
 
-If a key looks like this: `<0xFF 'a' 'b' 'c'>` then it will always sort AFTER anything else, including `'\xFF'`, so if you never insert a document under `key: FF` you can always retrive all the regular documents with `db.readStream({start: '', end: '\xFF'})`.
+If a key looks like this: `<0xFF 'a' 'b' 'c'>` then it will always sort AFTER anything else, including `'\xFF'`, so if you never insert a document under `key: FF` you can always retrieve all the regular documents with `db.readStream({start: '', end: '\xFF'})`.
 
 All my plugins that insert data use range-bucket, prefixing anything they insert with `'\xFF$PREFIX` where $PREFIX is a customizable prefix. some modules use more than one prefix.
 
@@ -143,7 +143,7 @@ Essentially, it just adds a record into the database (with a specific prefix, an
 
 ## TODO
 
-Plugins I want to write but havn't written yet.
+Plugins I want to write but haven't written yet.
 
 ### conditional update / merge
 
