@@ -26,7 +26,7 @@ Article on the CAP theorem and push notification databases, by @dominictarr.
 
 ### [Node.js + LevelDB](http://coderead.wordpress.com/2013/04/04/node-js-leveldb/)
 
-An introductory article about Node and LevelDB, by [@richorama](https://github.com/richorama]
+An introductory article about Node and LevelDB, by [@richorama](https://github.com/richorama)
 
 ### [LevelDB](https://github.com/oren/oren.github.com/blob/master/posts/leveldb.md)
 
