@@ -52,6 +52,10 @@ A Graph database built on top of LevelUP with pattern-matching and join support.
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
 
+### [firedup](https://github.com/eugeneware/firedup)
+
+A node.js implementation of firebase based on leveldb/levelup
+
 <a name="plugins"></a>
 ## [Plugins](#plugins)
 
@@ -202,6 +206,34 @@ Replicate from CouchDB to LevelDB.
 Auto incrementing keys.
 Read, write, delete fields in a record individually.  
 Read, write, delete records.  
+
+### [bytewise](https://github.com/deanlandolt/bytewise)
+
+A binary serialization which sorts bytewise for arbitrarily complex data structures, respecting typewise structured sorting efficiently.
+
+### [byteup](https://github.com/eugeneware/byteup)
+
+Adds the awesome [bytewise](https://github.com/deanlandolt/bytewise) sortable javascript type encoding as a native encoding for levelup.
+
+### [msgpackup](https://github.com/eugeneware/msgpackup)
+
+Adds the [msgpack](https://github.com/msgpack/msgpack) more efficient JSON serialization format as a native encoding for levelup.
+
+### [changeset](https://github.com/eugeneware/changeset)
+
+Library to diff JSON objects into atomic put and delete operations, and apply change sets to objects. Useful with Levelup/LevelDB object synchronization. 
+
+### [jsonquery](https://npmjs.org/package/jsonquery)
+
+Query your levelup instances with node.js streams with the mongodb query API.
+
+### [levelplus](https://npmjs.org/package/levelplus)
+
+Adds atomic updates, increments, array pushes, set additions, and user-defined atomic operations to levelup.
+
+### [levels](https://github.com/eugeneware/levels)
+
+levels is a light-weight LevelDB full text search for node.js (Port of TJ's [reds](https://github.com/visionmedia/reds) redis search engine to levelup)
 
 <a name="modules"></a>
 
