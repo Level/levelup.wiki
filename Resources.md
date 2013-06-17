@@ -18,11 +18,11 @@ Also see the [LevelUP README](https://github.com/rvagg/node-levelup#readme) for 
 
 ### [The Ultimate Database of The Future](http://async.ly/#The-ultimate-database-of-the-future)
 
-An introduction to LevelDB, by @hij1nx.
+An introduction to LevelDB, by [@hij1nx](https://github.com/h1jinx).
 
 ### [Working Around the CAP Theorem With Rumours-db](http://dominictarr.com/post/44516618714/working-around-the-cap-theorem-with-rumours-db)
 
-Article on the CAP theorem and push notification databases, by @dominictarr.
+Article on the CAP theorem and push notification databases, by [@dominictarr](https://github.com/dominictarr).
 
 ### [Node.js + LevelDB](http://coderead.wordpress.com/2013/04/04/node-js-leveldb/)
 
