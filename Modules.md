@@ -1,7 +1,7 @@
 # Modules
 
  - **[Databases](#databases)**
- - **[Plugins](#plugins)**
+ - **[Plugins](#plugins)**m
  - **[Modules](#modules)**
  - **[Tools](#tools)**
 
@@ -289,6 +289,10 @@ Access a LevelDB instance from multiple processes via HTTP.
 ### [suckit](https://github.com/deoxxa/suckit)
 
 Stream data into LevelDB via [level-store](https://github.com/juliangruber/level-store) over HTTP.
+
+### [level-serve](https://github.com/Wayla/level-serve)
+
+Streaming static file server based on LevelDB.
 
 <a name="tools"></a>
 ## [Tools](#tools)
