@@ -36,6 +36,10 @@ An introductory article about Node and LevelDB, by [@oren](https://github.com/or
 
 On using [level-sublevel](https://github.com/dominictarr/level-sublevel) to achieve a separation of data buckets, by [@oren](https://github.com/oren)
 
+### [Lexicographical Key Sorting in LevelDB](http://luke.xxx/post/52916123542/lexicographical-key-sorting-in-leveldb)
+
+Understanding what lexicographical sorting is and how its used in LevelDB to do great things like range queries, by [@st-luke](https://github.com/st-luke)
+
 <a name="presentations"></a>
 ## Presentations
 
