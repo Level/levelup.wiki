@@ -1,7 +1,7 @@
 # Modules
 
  - **[Databases](#databases)**
- - **[Plugins](#plugins)**m
+ - **[Plugins](#plugins)**
  - **[Modules](#modules)**
  - **[Tools](#tools)**
 
