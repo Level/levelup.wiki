@@ -54,3 +54,7 @@ An set of slides introducing LevelDB, how it works and how it can be used in Nod
 ### [LevelDB and Node Sitting in a Tree](http://r.va.gg/presentations/node.ninjas/)
 
 A set of slides introducing LevelDB, LevelUP and its extensions ecosystem, introductory level, by [@rvagg](https://github.com/rvagg) @ [Sydney Node.ninjas)(http://www.meetup.com/sydney-node-ninjas/)
+
+### [LevelDB and Node: An Introduction](http://r.va.gg/presentations/sf.nodebase.meetup/)
+
+A set of slides building on the above two presentations. For the *first* San Fransisco Node Databases meetup in June 2013.
