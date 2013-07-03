@@ -5,3 +5,4 @@ Applications built with LevelUp.
 * [lev](https://github.com/hij1nx/lev) — A commandline tool and repl (with autocomplete) for querying and managing leveldb instances.
 * [npm-search](https://github.com/dominictarr/npm-search) — An index of npm using levelup.
 * [connect-level](https://github.com/davidbanham/connect-level) - A connect/express session store backed by LevelDB via LevelUP
+* [norch](https://github.com/fergiemcdowall/Norch) - An experimental document search engine
