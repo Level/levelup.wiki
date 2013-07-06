@@ -152,6 +152,12 @@ Find all K/V-pairs prefixed by a certain key.
 
 `range(db, 'bucket:%s:', 'bucket-name').pipe(...)`
 
+### [level-replicate](https://github.com/dominictarr/level-replicate)
+
+master-master replication with levelup.
+
+Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
+
 ### [level-store](https://github.com/juliangruber/level-store)
 
 A streaming storage engine based on LevelDB.
