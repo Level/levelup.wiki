@@ -304,6 +304,10 @@ Streaming static file server based on LevelDB.
 
 Use async iterators instead of readable streams to traverse the database.
 
+### [level-object](https://github.com/juliangruber/level-object)
+
+Store objects in leveldb.
+
 <a name="tools"></a>
 ## [Tools](#tools)
 
