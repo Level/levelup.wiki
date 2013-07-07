@@ -308,6 +308,10 @@ Use async iterators instead of readable streams to traverse the database.
 
 Store objects in leveldb.
 
+### [level-fs](https://github.com/juliangruber/level-fs)
+
+node's fs module with leveldb as backend
+
 <a name="tools"></a>
 ## [Tools](#tools)
 
