@@ -300,6 +300,10 @@ Stream data into LevelDB via [level-store](https://github.com/juliangruber/level
 
 Streaming static file server based on LevelDB.
 
+### [levelup-iterator](https://github.com/mirkokiefer/levelup-iterator)
+
+Use async iterators instead of readable streams to traverse the database.
+
 <a name="tools"></a>
 ## [Tools](#tools)
 
