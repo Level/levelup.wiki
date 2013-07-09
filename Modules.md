@@ -1,73 +1,100 @@
 # Modules
 
- - **[Databases](#databases)**
- - **[Plugins](#plugins)**
- - **[Modules](#modules)**
- - **[Tools](#tools)**
+ - **[Complete databases](#databases)** - Node.js databases built with LevelUP / LevelDB
+ - **[Storage back-ends](#storage)** - Alternative storage back-ends for LevelUP
+ - **[Plugins](#plugins)** - extending LevelUP
+   - ***[Replication](#replication)***
+ - **[Modules](#modules)** - using LevelUP or providing external utilities for LevelUP
+ - **[Tools](#tools)** - LevelUP / LevelDB related tools and utilities
 
-If your npm module extends the database is some way, it's a plugin,
-but if you only pass the database to it, then it's a module.
+<a name="databases"></a>
+## Complete databases
 
-<a name="database"></a>
-## [Databases](#databases)
+### [tacodb](http://tacodb.org/)
 
-### [LevelUP](https://github.com/rvagg/node-levelup)
+A responsive, Node.js-style database ideal for realtime data. Highly modular and adaptable, allowing extension with the level* module ecosystem.
 
-An awesome LevelDB frontend for node, built on LevelDOWN.
+### [couchup](https://github.com/mikeal/couchup)
 
-### [LevelDOWN](https://github.com/rvagg/node-leveldown)
+A CouchDB implementation on top of LevelUP.
 
-A pure C++ LevelDB binding, exposing raw LevelDB operations.
-
-### [level.js](https://github.com/maxogden/level.js)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) sitting in front of IndexedDB in browsers. Can be used as an alternative backend to LevelUP.
-
-### [leveldown-gap](https://github.com/No9/node-leveldown-gap)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilises [localStorage in phonegap applications](http://docs.phonegap.com/en/1.2.0/phonegap_storage_storage.md.html). Supports Android iOS and Blackberry. Can be used as an alternative backend to LevelUP.  
-
-### [indexedup](https://github.com/ricardobeat/indexedup)
-
-Another implementation of the LevelUP API sitting in front of IndexedDB in browsers.
-
-### [leveled](https://github.com/juliangruber/node-leveled)
-
-Alternative LevelDB driver with a more performant API.
-
-### [level-cache](https://github.com/Raynos/level-cache)
-
-A caching module you can place in front of a levelup database. It will cache a subset
-of the database in an in-memory LRU cache based on configuration. It has an optional
-synchronous API which will return from the cache only.
-
-level-cache also doubles as in memory implementation of the LevelUP interface so that
-it can be used in unit tests or other situations where you want mocks.
-
-### [levelgraph](https://github.com/mcollina/node-levelgraph)
+### [LevelGraph](https://github.com/mcollina/node-levelgraph)
 
 A Graph database built on top of LevelUP with pattern-matching and join support.
-
-### [MemDOWN](https://github.com/rvagg/node-memdown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
 
 ### [firedup](https://github.com/eugeneware/firedup)
 
 A node.js implementation of firebase based on leveldb/levelup
 
+### [pushdb](https://github.com/mikeal/pushdb)
+
+A programmable database with document storage and unique indexing capabilities.
+
+### [PouchDB](http://pouchdb.com/)
+
+PouchDB is a JavaScript library that allows you to store and query data for web applications that need to work offline, and sync with an online database when you are online. Uses LevelUP when run in Node.js.
+
+### [PlumbDB](https://github.com/maxogden/plumbdb)
+
+HTTP request handlers for building web services on top of LevelDB. *(Not in active development)*
+
+<a name="storage"></a>
+## Storage back-ends
+
+[LevelUP](https://github.com/rvagg/node-levelup) is designed to allow swappable storage back-ends using the `'db'` option.
+
+### [LevelDOWN](https://github.com/rvagg/node-leveldown)
+
+A pure C++ LevelDB binding, exposing raw LevelDB operations. The default storage engine installed when you `npm install level`. Also the default engine that [LevelUP](https://github.com/rvagg/node-levelup) looks for when you don't provide a `'db'` option.
+
+### [level.js](https://github.com/maxogden/level.js)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) sitting in front of **IndexedDB in browsers**. Can be used as an alternative backend to LevelUP.
+
+### [leveldown-gap](https://github.com/No9/node-leveldown-gap)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilises **[localStorage in phonegap applications](http://docs.phonegap.com/en/1.2.0/phonegap_storage_storage.md.html)**. Supports Android iOS and Blackberry. Can be used as an alternative backend to LevelUP.  
+
+### [indexedup](https://github.com/ricardobeat/indexedup)
+
+Another implementation of the LevelUP API sitting in front of **IndexedDB in browsers**.
+
+### [MemDOWN](https://github.com/rvagg/node-memdown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
+
+### [leveled](https://github.com/juliangruber/node-leveled)
+
+*(Not LevelUP related)* Alternative LevelDB driver with a more performant API.
+
 <a name="plugins"></a>
-## [Plugins](#plugins)
+## Plugins
 
-### [level-cbatch](https://github.com/kesla/level-cbatch)
+**Plugins** extend LevelUP in some way, providing additional functionality beyond that provided by the core.
 
-Provides a chainable API for `db.batch()` 
+### [level-sublevel](https://github.com/dominictarr/level-sublevel)
+
+Adds the ability to create subsections that present the same API as LevelUP, but only write/read to a prefixed section, or bucket, of the key-space. Each section also has `level-hooks` installed.
+
+### [level-hooks](https://github.com/dominictarr/level-hooks)
+
+
+Implements a hook mechanism that allows you to intercept put, delete and batch operations on a db. You can then turn those operations into batches.
+
+Useful if you want to turn a put into an atomic batch for say an automatic map operation.
+
+*It is recommended that you use use level-sublevel instead of level-hooks directly*
+
+### [level-live-stream](https://github.com/dominictarr/level-live-stream)
+
+Like `db.createReadStream()` except it's live / tailable. i.e. instead of ending, it will stay open and stream changes to the database as they are inserted.
+
+### [level-livefeed](https://github.com/Raynos/level-livefeed)
+
+A live query of a range in LevelDB. Returns a [streams2](https://github.com/isaacs/readable-stream) stream
 
 ```js
-db.cbatch()
-    .put('foo', 'bar')
-    .del('hello')
-    .exec(callback)
+var stream = livefeed(db, { start: "foo:", end: "foo;" })
 ```
 
 ### [level-delete-range](https://github.com/Raynos/level-delete-range)
@@ -81,40 +108,9 @@ deleteRange(db, {
 }, cb)
 ```
 
-### [level-sublevel](https://github.com/dominictarr/level-sublevel)
-
-Adds ability to create subsections that present the same API as LevelUP,
-but only write/read to a prefixed section of the key-space.
-Each section also has `level-hooks` installed.
-
-### [level-hooks](https://github.com/dominictarr/level-hooks)
-
-*recommended: use level-sublevel instead*
-
-Implements a hook mechanism that allows you to intercept put, delete
-and batch operations on a db. You can then turn those operations into
-batches.
-
-Useful if you want to turn a put into an atomic batch for say an automatic
-map operation.
-
-### [level-live-stream](https://github.com/dominictarr/level-live-stream)
-
-Like `db.createReadStream()` except it's live / tailable. i.e. instead of ending,
-it will stay open and stream changes to the database as they are inserted.
-
-### [level-livefeed](https://github.com/Raynos/level-livefeed)
-
-A live query of a range in LevelDB. Returns a [streams2](https://github.com/isaacs/readable-stream) stream
-
-```js
-var stream = livefeed(db, { start: "foo:", end: "foo;" })
-```
-
 ### [level-namespace](https://github.com/kesla/level-namespace)
 
-Split your db up into multiple namespaces. Returns a LevelUP style db 
-object put every key is automatically namespaced.
+Split your db up into multiple namespaces. Returns a LevelUP style db object put every key is automatically namespaced.
 
 ### [level-scuttlebutt](https://github.com/dominictarr/level-scuttlebutt#level-scuttlebutt)
 
@@ -126,21 +122,17 @@ An alternative approach to storing scuttlebutts in LevelDB.
 
 ### [level-trigger](https://github.com/dominictarr/level-trigger)
 
-Triggers for LevelUP. Runs an async job when a key changes.
-All jobs will eventually run, even across restarts!
+Triggers for LevelUP. Runs an async job when a key changes. All jobs will eventually run, even across restarts!
 
 ### [map-reduce](https://github.com/dominictarr/map-reduce)
 
-A map reduce implementation on top of LevelDB. Allows you to define a map reduce
-query that will run on top of your db.
+A map reduce implementation on top of LevelDB. Allows you to define a map reduce query that will run on top of your db.
 
 The map reduces are incremental, and you can query the results in real-time
 
 ### [level-map-merge](https://github.com/dominictarr/level-map-merge)
 
-Like a map-reduce but simpler. Has a batch component that runs periodically,
-and a real-time component that fills in the gaps. Good for generating
-inverted indexes.
+Like a map-reduce but simpler. Has a batch component that runs periodically, and a real-time component that fills in the gaps. Good for generating inverted indexes.
 
 ### [level-inverted-index](https://github.com/dominictarr/level-inverted-index)
 
@@ -150,13 +142,9 @@ Create an inverted index for full-text search.
 
 Find all K/V-pairs prefixed by a certain key.
 
-`range(db, 'bucket:%s:', 'bucket-name').pipe(...)`
-
-### [level-replicate](https://github.com/dominictarr/level-replicate)
-
-master-master replication with levelup.
-
-Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
+```js
+range(db, 'bucket:%s:', 'bucket-name').pipe(...)
+```
 
 ### [level-store](https://github.com/juliangruber/level-store)
 
@@ -168,8 +156,7 @@ Use LevelDB as a static file server.
 
 ### [level-updater](https://github.com/hughsk/level-updater)
 
-Update keys without overlapping changes - makes it possible to
-implement an "atomic" incrementer, JSON merger, etc.
+Update keys without overlapping changes - makes it possible to implement an "atomic" incrementer, JSON merger, etc.
 
 ### [level-schedule](https://github.com/juliangruber/level-schedule)
 
@@ -195,23 +182,13 @@ Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiples 
   db.del([ 'foo', 'boom', 'whoa', 'wha' ], function (err) { /* .. */ })
 ```
 
-### [level-master](https://github.com/dominictarr/level-master)
-
-Master-Slave replication for LevelUP.
-
 ### [Level TTL](https://github.com/rvagg/node-level-ttl)
 
 Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries will be automatically cleared after the specified number of milliseconds.
 
-### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
-
-Replicate from CouchDB to LevelDB.
-
 ### [level-autotable](https://github.com/santoshrajan/levelup-autotable)
 
-Auto incrementing keys.
-Read, write, delete fields in a record individually.  
-Read, write, delete records.  
+Auto incrementing keys. Read, write, delete fields in a record individually. Read, write, delete records.  
 
 ### [bytewise](https://github.com/deanlandolt/bytewise)
 
@@ -219,11 +196,11 @@ A binary serialization which sorts bytewise for arbitrarily complex data structu
 
 ### [byteup](https://github.com/eugeneware/byteup)
 
-Adds the awesome [bytewise](https://github.com/deanlandolt/bytewise) sortable javascript type encoding as a native encoding for levelup.
+Adds the awesome [bytewise](https://github.com/deanlandolt/bytewise) sortable javascript type encoding as a native encoding for LevelUP.
 
 ### [msgpackup](https://github.com/eugeneware/msgpackup)
 
-Adds the [msgpack](https://github.com/msgpack/msgpack) more efficient JSON serialization format as a native encoding for levelup.
+Adds the [msgpack](https://github.com/msgpack/msgpack) more efficient JSON serialization format as a native encoding for LevelUP.
 
 ### [changeset](https://github.com/eugeneware/changeset)
 
@@ -235,15 +212,64 @@ Query your levelup instances with node.js streams with the mongodb query API.
 
 ### [levelplus](https://npmjs.org/package/levelplus)
 
-Adds atomic updates, increments, array pushes, set additions, and user-defined atomic operations to levelup.
+Adds atomic updates, increments, array pushes, set additions, and user-defined atomic operations to LevelUP.
 
 ### [levels](https://github.com/eugeneware/levels)
 
 levels is a light-weight LevelDB full text search for node.js (Port of TJ's [reds](https://github.com/visionmedia/reds) redis search engine to levelup)
 
-<a name="modules"></a>
+### [level-cache](https://github.com/Raynos/level-cache)
 
-## [Modules](#modules)
+A caching module you can place in front of a levelup database. It will cache a subset of the database in an in-memory LRU cache based on configuration. It has an optional synchronous API which will return from the cache only.
+
+level-cache also doubles as in memory implementation of the LevelUP interface so that it can be used in unit tests or other situations where you want mocks.
+
+### [level-cbatch](https://github.com/kesla/level-cbatch)
+
+Provides a chainable API for `db.batch()` 
+
+```js
+db.cbatch()
+    .put('foo', 'bar')
+    .del('hello')
+    .exec(callback)
+```
+
+*Note: this functionality is now provided by LevelUP core**
+
+### Replication
+
+### [level-replicate](https://github.com/dominictarr/level-replicate)
+
+master-master replication with levelup.
+
+Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
+
+### [level-master](https://github.com/dominictarr/level-master)
+
+Master-Slave replication for LevelUP.
+
+### [level-merkle](https://github.com/dominictarr/level-merkle)
+
+Uses [merkle-trees](http://en.wikipedia.org/wiki/Merkle_tree) to replicate data sets.
+Data must be sets, and currently, deletes are not supported.
+
+### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
+
+Replicate from CouchDB to LevelDB.
+
+<a name="modules"></a>
+## Modules
+
+**Modules** use LevelUP in some way, or provide useful external functionality, rather than specifically extending it.
+
+### [multilevel](https://github.com/juliangruber/multilevel)
+
+Expose a LevelDB over the network.
+
+### [multilevel-http](https://github.com/juliangruber/multilevel-http)
+
+Access a LevelDB instance from multiple processes via HTTP.
 
 ### [inverted-index](https://github.com/kordon/inverted)
 
@@ -257,7 +283,7 @@ Implements the encoding logic of a LevelUP-style database interface.
 
 The `db.createWriteStream()` interface factored out into a separate module. Only requires
 `db.put()` and `db.batch()`. Useful to implement a LevelUP style interface or with
-[leveldown](https://github.com/rvagg/node-leveldown)
+[LevelDOWN](https://github.com/rvagg/node-leveldown)
 
 ### [string-range](https://github.com/dominictarr/string-range)
 
@@ -284,14 +310,6 @@ Framework-agnostic, LevelDB-backed web server session manager.
 
 stream cursor to iterate through a ReadStream / KeyStream / ValueStream. e.g. `db.createReadStream().pipe(cursor.all(function (e, data) {}))`
 
-### [multilevel](https://github.com/juliangruber/multilevel)
-
-Expose a LevelDB over the network.
-
-### [multilevel-http](https://github.com/juliangruber/multilevel-http)
-
-Access a LevelDB instance from multiple processes via HTTP.
-
 ### [suckit](https://github.com/deoxxa/suckit)
 
 Stream data into LevelDB via [level-store](https://github.com/juliangruber/level-store) over HTTP.
@@ -310,10 +328,10 @@ Store objects in leveldb.
 
 ### [level-fs](https://github.com/juliangruber/level-fs)
 
-node's fs module with leveldb as backend
+Node's fs module with leveldb as backend
 
 <a name="tools"></a>
-## [Tools](#tools)
+## Tools
 
 ### [lev](https://github.com/hij1nx/lev)
 
