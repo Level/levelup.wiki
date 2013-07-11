@@ -330,6 +330,10 @@ Store objects in leveldb.
 
 Node's fs module with leveldb as backend
 
+### [level-paginate](https://github.com/juliangruber/level-paginate)
+
+Streaming pagination for leveldb.
+
 <a name="tools"></a>
 ## Tools
 
