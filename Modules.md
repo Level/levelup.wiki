@@ -334,6 +334,10 @@ Node's fs module with leveldb as backend
 
 Streaming pagination for leveldb.
 
+### [LevelTTLCache](https://github.com/rvagg/level-ttl-cache)
+
+A pass-through cache for arbitrary objects or binary data using LevelDB, expired by a TTL.
+
 <a name="tools"></a>
 ## Tools
 
