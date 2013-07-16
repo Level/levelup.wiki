@@ -338,6 +338,10 @@ Streaming pagination for leveldb.
 
 A pass-through cache for arbitrary objects or binary data using LevelDB, expired by a TTL.
 
+### [level-places](https://github.com/Wayla/level-places)
+
+Store and retrieve places near a lat/long pair.
+
 <a name="tools"></a>
 ## Tools
 
