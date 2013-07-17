@@ -342,6 +342,10 @@ A pass-through cache for arbitrary objects or binary data using LevelDB, expired
 
 Store and retrieve places near a lat/long pair.
 
+### [level-nearby-stream](https://github.com/juliangruber/level-nearby-stream)
+
+Stream in nearby places using the browser's geolocation and level-places.
+
 <a name="tools"></a>
 ## Tools
 
