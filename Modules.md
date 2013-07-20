@@ -350,6 +350,10 @@ Stream in nearby places using the browser's geolocation and level-places.
 
 Useful meta information about levelup methods.
 
+### [level-trie](https://github.com/juliangruber/level-trie)
+
+The TRIE data structure and search algorithm, on top of leveldb.
+
 <a name="tools"></a>
 ## Tools
 
