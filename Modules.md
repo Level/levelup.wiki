@@ -354,6 +354,14 @@ Useful meta information about levelup methods.
 
 The TRIE data structure and search algorithm, on top of leveldb.
 
+### [level-socket](https://github.com/maxogden/level-socket)
+
+Backend server that exposes a level over authenticated cross domain websockets
+
+### [level-user](https://github.com/maxogden/level-user)
+
+Client side library for authenticating with and moving data over a level-socket
+
 <a name="tools"></a>
 ## Tools
 
