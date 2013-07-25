@@ -63,6 +63,10 @@ Another implementation of the LevelUP API sitting in front of **IndexedDB in bro
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
 
+### [MysqlDOWN](https://github.com/kesla/mysqldown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a mysql backend.
+
 ### [leveled](https://github.com/juliangruber/node-leveled)
 
 *(Not LevelUP related)* Alternative LevelDB driver with a more performant API.
