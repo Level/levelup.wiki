@@ -142,6 +142,39 @@ Like a map-reduce but simpler. Has a batch component that runs periodically, and
 
 Create an inverted index for full-text search.
 
+### [level-queryengine](https://github.com/eugeneware/level-queryengine)
+
+A generic pluggable query-engine system (that supports indexes) for levelup/leveldb databases. 
+
+### [jsonquery-engine](https://github.com/eugeneware/jsonquery-engine)
+
+A full MongoDB query language implementation with INDEXES for querying your levelup/leveldb database.
+
+``` js
+// uses indexes
+db.ensureIndex('tags');
+db.ensureIndex('num');
+db.query({ $and: [ { tags: 'tag1' }, { num: { $lt: 100 } } ] }); // results stream
+```
+
+### [path-engine](https://github.com/eugeneware/path-engine)
+
+Query your levelup/leveldb engine using a javascript property path array syntax with INDEXES.
+
+``` js
+db.ensureIndex('car.make');
+db.query(['car', 'make', 'Toyota']); // results stream
+```
+
+### [subindex](https://github.com/eugeneware/subindex)
+
+Generic pluggable indexing system for leveldb/levelup.
+``` js
+db.ensureIndex('car.make');
+db.getBy('car.make', 'Toyota');
+db.dropIndex('car.make');
+```
+
 ### [level-range](https://github.com/juliangruber/level-range)
 
 Find all K/V-pairs prefixed by a certain key.
@@ -213,6 +246,12 @@ Library to diff JSON objects into atomic put and delete operations, and apply ch
 ### [jsonquery](https://npmjs.org/package/jsonquery)
 
 Query your levelup instances with node.js streams with the mongodb query API.
+
+``` js
+myJSONStream()
+.pipe(jsonquery({ val: { $and: [ { $gt: 970 }, { $gt: 950 } ] } })
+.on('data', console.log);
+```
 
 ### [levelplus](https://npmjs.org/package/levelplus)
 
