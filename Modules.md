@@ -389,6 +389,10 @@ Store and retrieve places near a lat/long pair.
 
 Stream in nearby places using the browser's geolocation and level-places.
 
+### [level-geospatial](https://github.com/richorama/level-geospatial)
+
+Store key values pairs with lat/lon coordinates, and query using a radius.
+
 ### [level-methods](https://github.com/Wayla/level-methods)
 
 Useful meta information about levelup methods.
