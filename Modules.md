@@ -409,6 +409,10 @@ Backend server that exposes a level over authenticated cross domain websockets
 
 Client side library for authenticating with and moving data over a level-socket
 
+### [level-reactive](https://github.com/juliangruber/level-reactive)
+
+Reactive templating for data stored in a LevelDB.
+
 <a name="tools"></a>
 ## Tools
 
