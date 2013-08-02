@@ -419,7 +419,7 @@ LevelUp + MemDown.
 
 ### [level-live-cache](https://github.com/juliangruber/level-live-cache)
 
-WIP live cache.
+An in-memory cache that keeps up to date with its source.
 
 <a name="tools"></a>
 ## Tools
