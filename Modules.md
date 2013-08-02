@@ -413,6 +413,14 @@ Client side library for authenticating with and moving data over a level-socket
 
 Reactive templating for data stored in a LevelDB.
 
+### [MemDB](https://github.com/juliangruber/memdb)
+
+LevelUp + MemDown.
+
+### [level-live-cache](https://github.com/juliangruber/level-live-cache)
+
+WIP live cache.
+
 <a name="tools"></a>
 ## Tools
 
