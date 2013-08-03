@@ -421,6 +421,10 @@ LevelUp + MemDown.
 
 An in-memory cache that keeps up to date with its source.
 
+### [level-co](https://github.com/juliangruber/level-co)
+
+LevelUP wrappers for co.
+
 <a name="tools"></a>
 ## Tools
 
