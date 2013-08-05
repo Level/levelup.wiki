@@ -425,6 +425,10 @@ An in-memory cache that keeps up to date with its source.
 
 LevelUP wrappers for co.
 
+### [level-list](https://github.com/juliangruber/level-list)
+
+Map lists of data stored in a LevelDB to DOM elements.
+
 <a name="tools"></a>
 ## Tools
 
