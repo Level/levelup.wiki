@@ -429,6 +429,10 @@ LevelUP wrappers for co.
 
 Map lists of data stored in a LevelDB to DOM elements.
 
+### [level-average](https://github.com/juliangruber/level-average)
+
+Calculate rolling averages in a LevelDB.
+
 <a name="tools"></a>
 ## Tools
 
