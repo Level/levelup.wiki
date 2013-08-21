@@ -280,6 +280,15 @@ db.cbatch()
 
 *Note: this functionality is now provided by LevelUP core**
 
+### [level-set](https://github.com/maiah/level-set)
+
+Saves JSON to your LevelDB. Converting your JSON to LevelDB key-value pair data structure.
+
+
+### [level-push](https://github.com/maiah/level-push)
+
+Saves JSON to your LevelDB using `level-set` with auto-generated UUID.
+
 ### Replication
 
 ### [level-replicate](https://github.com/dominictarr/level-replicate)
