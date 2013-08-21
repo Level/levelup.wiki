@@ -442,6 +442,10 @@ Map lists of data stored in a LevelDB to DOM elements.
 
 Calculate rolling averages in a LevelDB.
 
+### [level-jobs](https://github.com/pgte/level-jobs)
+
+Job Queue in LevelDB for Node.js.
+
 <a name="tools"></a>
 ## Tools
 
