@@ -5,4 +5,4 @@ Applications built with LevelUp.
 * [lev](https://github.com/hij1nx/lev) — A commandline tool and repl (with autocomplete) for querying and managing leveldb instances.
 * [npm-search](https://github.com/dominictarr/npm-search) — An index of npm using levelup.
 * [connect-level](https://github.com/davidbanham/connect-level) - A connect/express session store backed by LevelDB via LevelUP
-* [search-index](https://github.com/fergiemcdowall/search-index) A search index library thats a bit like Lucene only simpler. Available on npm. Engine behind [Norch](http://blog.comperiosearch.com/blog/2013/07/05/norch-a-search-engine-for-node-js/)
+* [search-index](https://github.com/fergiemcdowall/search-index) A search index library thats a bit like Lucene only simpler. Available on npm. Engine behind [Forage](https://github.com/fergiemcdowall/forage)
