@@ -32,7 +32,7 @@ An introductory article about Node and LevelDB, by [@richorama](https://github.c
 
 An introductory article about Node and LevelDB, by [@oren](https://github.com/oren)
 
-### [Creating table-like structure in LevelDB with sublevel](https://github.com/oren/oren.github.com/blob/master/posts/sublevel.md)
+### [Creating table-like structure in LevelDB with sublevel](https://github.com/oren/oren.github.io/blob/master/posts/sublevel.md)
 
 On using [level-sublevel](https://github.com/dominictarr/level-sublevel) to achieve a separation of data buckets, by [@oren](https://github.com/oren)
 
