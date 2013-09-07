@@ -446,6 +446,10 @@ Calculate rolling averages in a LevelDB.
 
 Job Queue in LevelDB for Node.js.
 
+### [level-exists](https://github.com/juliangruber/level-exists)
+
+Check if a datum exists without reading its value.
+
 <a name="tools"></a>
 ## Tools
 
