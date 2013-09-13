@@ -450,6 +450,10 @@ Job Queue in LevelDB for Node.js.
 
 Check if a datum exists without reading its value.
 
+### [level-secondary](https://github.com/juliangruber/level-secondary)
+
+Create and query secondary indexes.
+
 <a name="tools"></a>
 ## Tools
 
