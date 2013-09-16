@@ -284,7 +284,6 @@ db.cbatch()
 
 Saves JSON to your LevelDB. Converting your JSON to LevelDB key-value pair data structure.
 
-
 ### [level-push](https://github.com/maiah/level-push)
 
 Saves JSON to your LevelDB using `level-set` with auto-generated UUID.
@@ -453,6 +452,26 @@ Check if a datum exists without reading its value.
 ### [level-secondary](https://github.com/juliangruber/level-secondary)
 
 Create and query secondary indexes.
+
+### [level-sec](https://github.com/juliangruber/level-sec)
+
+High-level API for creating secondary indexes.
+
+### [level-mirror](https://github.com/juliangruber/level-mirror)
+
+Mirror and optionally transform data from one sublevel into another.
+
+### [level-delete-stream](https://github.com/juliangruber/level-delete-stream)
+
+A deleteStream for LevelUp.
+
+### [level-array](https://github.com/juliangruber/level-array)
+
+The array datatype inside leveldb.
+
+### [level-move](https://github.com/juliangruber/level-move)
+
+Move a value to another key, inside a LevelDB.
 
 <a name="tools"></a>
 ## Tools
