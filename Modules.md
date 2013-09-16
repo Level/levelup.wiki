@@ -473,6 +473,10 @@ The array datatype inside leveldb.
 
 Move a value to another key, inside a LevelDB.
 
+### [level-queue-type](https://github.com/mcollina/level-queue-type)
+
+The queue datatype inside leveldb.
+
 <a name="tools"></a>
 ## Tools
 
