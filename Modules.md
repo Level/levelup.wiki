@@ -288,6 +288,10 @@ Saves JSON to your LevelDB. Converting your JSON to LevelDB key-value pair data 
 
 Saves JSON to your LevelDB using `level-set` with auto-generated UUID.
 
+### [level-indico](https://github.com/mariocasciaro/level-indico)
+
+Yet another indexing plugin for your LevelDB. By providing only a low-level querying mechanism it gives you the power to build more complicated and optimized queries on top of it.
+
 ### Replication
 
 ### [level-replicate](https://github.com/dominictarr/level-replicate)
