@@ -481,6 +481,10 @@ Move a value to another key, inside a LevelDB.
 
 The queue datatype inside leveldb.
 
+### [level-sublevel-stream](https://github.com/juliangruber/level-sublevel-stream)
+
+Find all the sublevels of a given database, not requiring them to be in memory already.
+
 <a name="tools"></a>
 ## Tools
 
