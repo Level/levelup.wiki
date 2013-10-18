@@ -134,6 +134,10 @@ A map reduce implementation on top of LevelDB. Allows you to define a map reduce
 
 The map reduces are incremental, and you can query the results in real-time
 
+### [map-reduce-chained](https://github.com/ryanramage/map-reduce-chained)
+
+Extends map-reduce and level-mapped-index to provide easy to setup chained map reduce. An example use case is to find the top 10 values after a reduce.
+
 ### [level-map-merge](https://github.com/dominictarr/level-map-merge)
 
 Like a map-reduce but simpler. Has a batch component that runs periodically, and a real-time component that fills in the gaps. Good for generating inverted indexes.
