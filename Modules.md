@@ -489,6 +489,10 @@ The queue datatype inside leveldb.
 
 Find all the sublevels of a given database, not requiring them to be in memory already.
 
+### [level-sum](https://github.com/juliangruber/level-sum)
+
+Calculate sums in a LevelDB and get live updates.
+
 <a name="tools"></a>
 ## Tools
 
