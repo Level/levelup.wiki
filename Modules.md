@@ -296,6 +296,11 @@ Saves JSON to your LevelDB using `level-set` with auto-generated UUID.
 
 Yet another indexing plugin for your LevelDB. By providing only a low-level querying mechanism it gives you the power to build more complicated and optimized queries on top of it.
 
+### [level-superlevel](https://github.com/randymized/level-superlevel)
+
+Sublevel partitions the database.  Superlevel adds a super level to the root partition that allows accessing the entire database. This allows things like discovering sublevels and browsing the database content without knowledge of the sublevel structure.
+
+
 ### Replication
 
 ### [level-replicate](https://github.com/dominictarr/level-replicate)
