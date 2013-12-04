@@ -213,7 +213,7 @@ Indexes for LevelUP built on [map-reduce](https://github.com/dominictarr/map-red
 
 ### [Level-Multiply](https://github.com/rvagg/node-level-multiply)
 
-Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiples keys & values:
+Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiple keys & values:
 
 ```js
   db.put({ foo: 'bar', boom: 'bang', whoa: 'dude' }, function (err) { /* .. */ })
