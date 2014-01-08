@@ -28,6 +28,9 @@ Article on the CAP theorem and push notification databases, by [@dominictarr](ht
 
 An introductory article about Node and LevelDB, by [@richorama](https://github.com/richorama)
 
+### [Brincando com LevelDB](http://udgwebdev.com/brincando-com-leveldb)
+An brazilian post which explain how to build a simple API using Express + LevelUP, by [@caio-ribeiro-pereira](https://github.com/caio-ribeiro-pereira) 
+
 ### [LevelDB](https://github.com/oren/oren.github.com/blob/master/posts/leveldb.md)
 
 An introductory article about Node and LevelDB, by [@oren](https://github.com/oren)
