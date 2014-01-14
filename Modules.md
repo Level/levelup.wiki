@@ -498,6 +498,10 @@ Find all the sublevels of a given database, not requiring them to be in memory a
 
 Calculate sums in a LevelDB and get live updates.
 
+### [level-tree](https://github.com/calvinmetcalf/level-tree)
+
+Geospatial indexing in LevelDB
+
 <a name="tools"></a>
 ## Tools
 
