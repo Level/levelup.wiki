@@ -500,7 +500,7 @@ Calculate sums in a LevelDB and get live updates.
 
 ### [level-tree](https://github.com/calvinmetcalf/level-tree)
 
-Geospatial indexing in LevelDB
+Geospatial indexing for GeoJSON in LevelDB
 
 <a name="tools"></a>
 ## Tools
