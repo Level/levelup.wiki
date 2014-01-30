@@ -51,9 +51,9 @@ A pure C++ LevelDB binding, exposing raw LevelDB operations. The default storage
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) sitting in front of **IndexedDB in browsers**. Can be used as an alternative backend to LevelUP.
 
-### [leveldown-gap](https://github.com/No9/node-leveldown-gap)
+### [localstorage-down](https://github.com/No9/localstorage-down)
 
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilises **[localStorage in phonegap applications](http://docs.phonegap.com/en/1.2.0/phonegap_storage_storage.md.html)**. Supports Android iOS and Blackberry. Can be used as an alternative backend to LevelUP.  
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilizes localStorage. Supports Android, iOS, and Blackberry via PhoneGap. Can be used as an alternative backend to LevelUP.
 
 ### [indexedup](https://github.com/ricardobeat/indexedup)
 
