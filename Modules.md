@@ -38,6 +38,10 @@ PouchDB is a JavaScript library that allows you to store and query data for web 
 
 HTTP request handlers for building web services on top of LevelDB. *(Not in active development)*
 
+### [timestreamdb](https://github.com/brycebaril/timestreamdb)
+
+A full-featured timeseries database on top of LevelDB. Includes a library for streaming statistical operations on timeseries data including joins, aggregates, filters, and map-like operations.
+
 <a name="storage"></a>
 ## Storage back-ends
 
@@ -300,6 +304,9 @@ Yet another indexing plugin for your LevelDB. By providing only a low-level quer
 
 Sublevel partitions the database.  Superlevel adds a super level to the root partition that allows accessing the entire database. This allows things like discovering sublevels and browsing the database content without knowledge of the sublevel structure.
 
+### [level-version](https://github.com/brycebaril/level-version)
+
+Automatically versioned data on put. Either specify the version going in or allow it to be timestamped. By default operations act on the most recent data, or you can stream the history of a single key.
 
 ### Replication
 
