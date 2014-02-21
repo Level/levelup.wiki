@@ -71,6 +71,10 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a mysql backend.
 
+### [azureleveldown](https://github.com/richorama/azureleveldown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using Windows Azure Table Storage.
+
 ### [leveled](https://github.com/juliangruber/node-leveled)
 
 *(Not LevelUP related)* Alternative LevelDB driver with a more performant API.
