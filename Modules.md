@@ -318,6 +318,10 @@ Automatically versioned data on put. Either specify the version going in or allo
 
 master-master replication with levelup.
 
+### [level-replicator](https://github.com/hij1nx/level-replicator)
+
+master-master replication, same goal as `level-replicate` but different approach.
+
 Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
 
 ### [level-master](https://github.com/dominictarr/level-master)
@@ -512,6 +516,14 @@ Calculate sums in a LevelDB and get live updates.
 ### [level-tree](https://github.com/calvinmetcalf/level-tree)
 
 Geospatial indexing for GeoJSON in LevelDB
+
+### [level-subtree](https://github.com/hij1nx/level-subtree)
+
+Generate a tree from the sublevels of a leveldb, useful when there is no manifest.
+
+### [level-sql](https://github.com/hij1nx/level-sql)
+
+An SQL front end for level-* databases.
 
 <a name="tools"></a>
 ## Tools
