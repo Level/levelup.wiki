@@ -79,6 +79,10 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 *(Not LevelUP related)* Alternative LevelDB driver with a more performant API.
 
+### [SQLdown](https://github.com/calvinmetcalf/SQLdown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [sqlite3](https://github.com/mapbox/node-sqlite3) backend.
+
 <a name="plugins"></a>
 ## Plugins
 
