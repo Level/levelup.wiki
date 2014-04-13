@@ -42,6 +42,14 @@ HTTP request handlers for building web services on top of LevelDB. *(Not in acti
 
 A full-featured timeseries database on top of LevelDB. Includes a library for streaming statistical operations on timeseries data including joins, aggregates, filters, and map-like operations.
 
+### [len](https://github.com/binocarlos/len)
+
+Len is a resource booking database using LevelDB for storage.  Useful for calendar and gantt chart apps and for questions like 'can a customer book this resource starting X and ending Y'.
+
+### [lem](https://github.com/binocarlos/lem)
+
+Lem is a telemetry storage database using LevelDB.  Keys are indexed by timestamp and you can read values in-between 2 points in time.
+
 <a name="storage"></a>
 ## Storage back-ends
 
