@@ -537,6 +537,14 @@ Generate a tree from the sublevels of a leveldb, useful when there is no manifes
 
 An SQL front end for level-* databases.
 
+### [level-index-update](https://github.com/binocarlos/level-index-update)
+
+A module to remove the old indexes in the same batch as the new ones are inserted
+
+### [level-path-index](https://github.com/binocarlos/level-path-index)
+
+Index properties of items that live in a tree of materialized paths
+
 <a name="tools"></a>
 ## Tools
 
