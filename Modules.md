@@ -1,6 +1,7 @@
 # Modules
 
  - **[Complete databases](#databases)** - Node.js databases built with LevelUP / LevelDB
+ - **[ORMs](#orms)** - Object Relational Models that make 
  - **[Storage back-ends](#storage)** - Alternative storage back-ends for LevelUP
  - **[Plugins](#plugins)** - extending LevelUP
    - ***[Replication](#replication)***
@@ -49,6 +50,12 @@ Len is a resource booking database using LevelDB for storage.  Useful for calend
 ### [lem](https://github.com/binocarlos/lem)
 
 Lem is a telemetry storage database using LevelDB.  Keys are indexed by timestamp and you can read values in-between 2 points in time.
+
+<a name="orms"></a>
+
+### [Dulcimer](https://github.com/fritzy/dulcimer)
+
+Dulcimer allows you define JSON models and then helps you manage indexes, children, foreign keys, and much more.
 
 <a name="storage"></a>
 ## Storage back-ends
