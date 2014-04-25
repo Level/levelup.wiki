@@ -99,6 +99,10 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [sqlite3](https://github.com/mapbox/node-sqlite3) backend.
 
+### [RiakDOWN](https://github.com/nlf/riakdown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [riakpbc](https://github.com/nlf/riakpbc) backend.
+
 <a name="plugins"></a>
 ## Plugins
 
