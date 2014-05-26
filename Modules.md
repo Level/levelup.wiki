@@ -103,6 +103,11 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [riakpbc](https://github.com/nlf/riakpbc) backend.
 
+### [RedisDOWN](https://github.com/hmalphettes/redisdown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [redis](http://redis.io) backend.
+
+
 <a name="plugins"></a>
 ## Plugins
 
