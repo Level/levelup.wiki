@@ -83,6 +83,10 @@ Another implementation of the LevelUP API sitting in front of **IndexedDB in bro
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
 
+### [jsondown](https://github.com/toolness/jsondown)
+
+A drop-in replacement for LevelDOWN that writes to a JSON file on disk. It also retains the contents of the entire JSON file in memory, so it's only really useful for debugging purposes and/or very small data stores that need just a pinch of persistence.
+
 ### [MysqlDOWN](https://github.com/kesla/mysqldown)
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a mysql backend.
