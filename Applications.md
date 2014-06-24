@@ -7,3 +7,4 @@ Applications built with LevelUp.
 * [connect-level](https://github.com/davidbanham/connect-level) - A connect/express session store backed by LevelDB via LevelUP
 * [search-index](https://github.com/fergiemcdowall/search-index) A search index library thats a bit like Lucene only simpler. Available on npm. Engine behind [Forage](https://github.com/fergiemcdowall/forage)
 * [Hadron](https://github.com/hadronjs/hadron) - A hackable publishing platform using LevelDB as main database.
+* [Groove Basin](https://github.com/andrewrk/groovebasin) - Music player server with a web-based user interface. Uses LevelUp for the music library database.
