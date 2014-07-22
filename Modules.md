@@ -111,6 +111,8 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [redis](http://redis.io) backend.
 
+### [MedeaDOWN](https://github.com/kesla/medeadown)
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using [medea](https://github.com/argo/medea) as the backend.
 
 <a name="plugins"></a>
 ## Plugins
