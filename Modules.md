@@ -101,7 +101,7 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 ### [SQLdown](https://github.com/calvinmetcalf/SQLdown)
 
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that can use sqlite3, postgres, mysql, or websql as a backend.
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that can use sqlite3, postgres, mysql, or websql as a backend, uses [knex](https://github.com/tgriesser/knex).
 
 ### [RiakDOWN](https://github.com/nlf/riakdown)
 
