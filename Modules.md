@@ -51,6 +51,10 @@ Len is a resource booking database using LevelDB for storage.  Useful for calend
 
 Lem is a telemetry storage database using LevelDB.  Keys are indexed by timestamp and you can read values in-between 2 points in time.
 
+### [dat](https://github.com/maxogden/dat)
+
+Dat is a built on top of LevelDB and lets you build streaming data pipelines that can be shared and replicated by others.
+
 <a name="orms"></a>
 ## ORMs
 
