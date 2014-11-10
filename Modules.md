@@ -123,6 +123,22 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 **Plugins** extend LevelUP in some way, providing additional functionality beyond that provided by the core.
 
+### [level-subkey](https://github.com/snowyu/level-subkey)
+
+The level-subkey use the path to separate sections of levelup, with hooks!
+these sublevels are called dynamic subkey.
+The level-subkey is modified from [level-sublevel](https://github.com/dominictarr/level-sublevel).
+
+``` js
+var db = require('level-subkey')(require('levelup')('/tmp/db'))
+var stuff = db.subkey('stuff') //sublevel() function is deprecated, use subkey() instead.
+var animal = stuff.subkey('animal')
+var plant = stuff.subkey('plant')
+animal.put("pig", value, function () {})
+db.put("/stuff/animal/pig", value, function(err){}) //=animal.put("pig",...
+animal.put("../plant/cucumber", value, function (err) {}) //=plant.put("cucumber",
+```
+
 ### [level-sublevel](https://github.com/dominictarr/level-sublevel)
 
 Adds the ability to create subsections that present the same API as LevelUP, but only write/read to a prefixed section, or bucket, of the key-space. Each section also has `level-hooks` installed.
