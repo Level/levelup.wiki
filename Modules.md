@@ -595,7 +595,7 @@ Index properties of items that live in a tree of materialized paths
 
 A CLI REPL interface for LevelDB. Useful for exploring your LevelDB stores.
 
-### [level-repl](https://github.com/lapwinglabs/level-repl)
+### [leveldb-repl](https://github.com/lapwinglabs/leveldb-repl)
 
 Super simple REPL for LevelDB. Supports filter globbing.
 
