@@ -371,7 +371,7 @@ Automatically versioned data on put. Either specify the version going in or allo
 
 ### [level-replicate](https://github.com/dominictarr/level-replicate)
 
-master-master replication with levelup.
+master-master replication with levelup. Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
 
 ### [level-replicator](https://github.com/hij1nx/level-replicator)
 
@@ -380,8 +380,6 @@ master-master replication, same goal as `level-replicate` but different approach
 ### [level-2pc](https://github.com/hij1nx/level-2pc)
 
 A two-phase commit protocol.
-
-Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
 
 ### [level-master](https://github.com/dominictarr/level-master)
 
