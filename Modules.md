@@ -601,7 +601,7 @@ A CLI REPL interface for LevelDB. Useful for exploring your LevelDB stores.
 
 Super simple REPL for LevelDB. Supports filter globbing.
 
-### [levelweb](https://github.com/hij1nx/levelweb)
+### [levelweb](https://github.com/hij1nx/levelui)
 
 A LevelDB GUI. Includes simple data visualization tools.
 
