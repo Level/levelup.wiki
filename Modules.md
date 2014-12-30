@@ -290,6 +290,10 @@ Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiple k
 
 Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries will be automatically cleared after the specified number of milliseconds.
 
+### [Tiny Level TTL](https://github.com/ArtskydJ/tiny-level-ttl)
+
+A levelup plugin that enforces a time to live (TTL) on a given (sub)database. Supports `level-sublevel` 5 & 6, and `level-spaces`. Also respects `level-lock` locks.
+
 ### [level-autotable](https://github.com/santoshrajan/levelup-autotable)
 
 Auto incrementing keys. Read, write, delete fields in a record individually. Read, write, delete records.  
