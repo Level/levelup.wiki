@@ -118,6 +118,10 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 ### [MedeaDOWN](https://github.com/kesla/medeadown)
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using [medea](https://github.com/argo/medea) as the backend.
 
+### [dynamo-down](https://github.com/jed/dynamo-down)
+
+An implementation of the LevelDOWN API using AWS's [DynamoDB](http://aws.amazon.com/dynamodb) as the backend.
+
 <a name="plugins"></a>
 ## Plugins
 
