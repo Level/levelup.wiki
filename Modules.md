@@ -62,6 +62,10 @@ Dat is a built on top of LevelDB and lets you build streaming data pipelines tha
 
 Dulcimer allows you define JSON models and then helps you manage indexes, children, foreign keys, and much more.
 
+### [skeyma](https://github.com/jed/skeyma)
+
+skeyma turns a ES6-like template string (like `${forumId}/${postId}`) into parse/serialize stream transforms that convert objects like `{forumId, postId, text}` into KV objects like `{key, text}` and back.
+
 <a name="storage"></a>
 ## Storage back-ends
 
