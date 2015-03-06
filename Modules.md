@@ -11,7 +11,7 @@
 <a name="databases"></a>
 ## Complete databases
 
-### [tacodb](http://tacodb.org/)
+### [tacodb](https://github.com/dominictarr/tacodb)
 
 A responsive, Node.js-style database ideal for realtime data. Highly modular and adaptable, allowing extension with the level* module ecosystem.
 
