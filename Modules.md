@@ -614,6 +614,10 @@ The `db.createWriteStream()` interface factored out into a separate module. Only
 
 `level-ws` was extracted from the core LevelUP at version 0.18.0 and provides the most basic general-case WriteStream for LevelUP.
 
+### [level-batch-stream](https://github.com/jcrugzz/level-batch-stream)
+
+A stream interface for executing batches into any `levelup` instance passed in. Expects a stream of arrays or single of batch objects (e.g `{ type: put, key: 'hello', value: 'world' }`). Best when used in conjunction with [`batch-stream`](https://github.com/segmentio/batch-stream) for tweaking batch size and [`concurrent-writable`](https://github.com/jcrugzz/concurrent-writable) to tweak the concurrent writes to the database.
+
 <a name="tools"></a>
 ## Tools
 
