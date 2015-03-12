@@ -6,6 +6,7 @@
  - **[Plugins](#plugins)** - extending LevelUP
    - ***[Replication](#replication)***
  - **[Modules](#modules)** - using LevelUP or providing external utilities for LevelUP
+ - **[write-streams](#write-streams)** - write stream implementations for writing data to LevelUP
  - **[Tools](#tools)** - LevelUP / LevelDB related tools and utilities
 
 <a name="databases"></a>
@@ -431,12 +432,6 @@ Inverted index built upon LevelUP
 
 Implements the encoding logic of a LevelUP-style database interface.
 
-### [level-write-stream](https://github.com/Raynos/level-write-stream)
-
-The `db.createWriteStream()` interface factored out into a separate module. Only requires
-`db.put()` and `db.batch()`. Useful to implement a LevelUP style interface or with
-[LevelDOWN](https://github.com/rvagg/node-leveldown)
-
 ### [string-range](https://github.com/dominictarr/string-range)
 
 Manipulate string ranges for `db.createReadStream()` 
@@ -605,6 +600,19 @@ A module to remove the old indexes in the same batch as the new ones are inserte
 ### [level-path-index](https://github.com/binocarlos/level-path-index)
 
 Index properties of items that live in a tree of materialized paths
+
+<a name="write-streams"></a>
+## write-streams
+
+### [level-write-stream](https://github.com/Raynos/level-write-stream)
+
+The `db.createWriteStream()` interface factored out into a separate module. Only requires
+`db.put()` and `db.batch()`. Useful to implement a LevelUP style interface or with
+[LevelDOWN](https://github.com/rvagg/node-leveldown)
+
+### [level-ws](https://github.com/Level/level-ws)
+
+`level-ws` was extracted from the core LevelUP at version 0.18.0 and provides the most basic general-case WriteStream for LevelUP.
 
 <a name="tools"></a>
 ## Tools
