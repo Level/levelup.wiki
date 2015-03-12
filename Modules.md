@@ -127,6 +127,10 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 An implementation of the LevelDOWN API using AWS's [DynamoDB](http://aws.amazon.com/dynamodb) as the backend.
 
+### [MongoDOWN](https://github.com/watson/mongodown)
+
+A drop-in replacement for LevelDOWN that runs on MongoDB.
+
 <a name="plugins"></a>
 ## Plugins
 
