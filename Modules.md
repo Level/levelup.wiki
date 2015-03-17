@@ -622,6 +622,10 @@ The `db.createWriteStream()` interface factored out into a separate module. Only
 
 A stream interface for executing batches into any `levelup` instance passed in. Expects a stream of arrays or single of batch objects (e.g `{ type: put, key: 'hello', value: 'world' }`). Best when used in conjunction with [`batch-stream`](https://github.com/segmentio/batch-stream) for tweaking batch size and [`concurrent-writable`](https://github.com/jcrugzz/concurrent-writable) to tweak the concurrent writes to the database.
 
+### [level-writestream](https://github.com/pgte/level-writestream)
+
+Streams2-compliant write stream for LevelUP.
+
 <a name="tools"></a>
 ## Tools
 
