@@ -56,6 +56,10 @@ Lem is a telemetry storage database using LevelDB.  Keys are indexed by timestam
 
 Dat is a built on top of LevelDB and lets you build streaming data pipelines that can be shared and replicated by others.
 
+### [LinvoDB](https://github.com/Ivshti/linvodb3)
+
+Persistent database on top of LevelUp for Node.js/NW.js with MongoDB-style queries, Mongoose-like models and a map/reduce system.
+
 <a name="orms"></a>
 ## ORMs
 
