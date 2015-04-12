@@ -388,6 +388,27 @@ Sublevel partitions the database.  Superlevel adds a super level to the root par
 
 Automatically versioned data on put. Either specify the version going in or allow it to be timestamped. By default operations act on the most recent data, or you can stream the history of a single key.
 
+### [q-level](https://github.com/mvayngrib/q-level)
+
+levelup with Q promises
+
+```js
+db.batch([
+    { type: 'put', key: 'a', value: 1 },
+    { type: 'put', key: 'b', value: 2 },
+    { type: 'put', key: 'c', value: 3 }
+  ])
+  .then(function() {
+    return db.createReadStream()
+  })
+  .progress(function(data) {
+    console.log(data)
+  })
+  .then(function() {
+    return db.close()
+  })
+```
+
 ### Replication
 
 ### [level-replicate](https://github.com/dominictarr/level-replicate)
