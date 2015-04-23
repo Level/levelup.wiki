@@ -34,7 +34,7 @@ A programmable database with document storage and unique indexing capabilities.
 
 ### [PouchDB](http://pouchdb.com/)
 
-PouchDB is a JavaScript library that allows you to store and query data for web applications that need to work offline, and sync with an online database when you are online. Uses LevelUP when run in Node.js.
+PouchDB is a JavaScript library that allows you to store and query data offline, and then sync with CouchDB when online. Uses LevelUP when run in Node, and [can use any *DOWN adapter](http://pouchdb.com/adapters.html#pouchdb_in_node_js) in the browser, in Node, or [as its own server](https://github.com/pouchdb/pouchdb-server).
 
 ### [PlumbDB](https://github.com/maxogden/plumbdb)
 
