@@ -135,6 +135,10 @@ An implementation of the LevelDOWN API using AWS's [DynamoDB](http://aws.amazon.
 
 A drop-in replacement for LevelDOWN that runs on MongoDB.
 
+### [sheet-down](https://github.com/jed/sheet-down)
+
+The LevelDOWN API over [Google Sheets](https://docs.google.com/spreadsheets).
+
 <a name="plugins"></a>
 ## Plugins
 
