@@ -139,6 +139,10 @@ The LevelDOWN API over [Google Sheets](https://docs.google.com/spreadsheets).
 
 A Node.js [RocksDB](http://rocksdb.org/) binding, LevelDOWN-compatible.
 
+### [leveldown-basho](https://www.npmjs.com/package/leveldown-basho)
+
+A LevelDOWN-compatible Node.js binding for [Basho's LevelDB fork](https://github.com/basho/leveldb) (which is used in Riak).
+
 <a name="plugins"></a>
 ## Plugins
 
