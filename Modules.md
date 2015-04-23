@@ -135,6 +135,10 @@ A drop-in replacement for LevelDOWN that runs on MongoDB.
 
 The LevelDOWN API over [Google Sheets](https://docs.google.com/spreadsheets).
 
+### [rocksdb](https://www.npmjs.com/package/rocksdb)
+
+A Node.js [RocksDB](http://rocksdb.org/) binding, LevelDOWN-compatible.
+
 <a name="plugins"></a>
 ## Plugins
 
