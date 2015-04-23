@@ -108,10 +108,6 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using Windows Azure Table Storage.
 
-### [leveled](https://github.com/juliangruber/node-leveled)
-
-*(Not LevelUP related)* Alternative LevelDB driver with a more performant API.
-
 ### [SQLdown](https://github.com/calvinmetcalf/SQLdown)
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that can use sqlite3, postgres, mysql, or websql as a backend, uses [knex](https://github.com/tgriesser/knex).
