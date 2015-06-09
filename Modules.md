@@ -88,6 +88,10 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilizes localStorage. Supports Android, iOS, and Blackberry via PhoneGap. Can be used as an alternative backend to LevelUP.
 
+### [asyncstorage-down](https://github.com/tradle/asyncstorage-down)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilizes AsyncStorage from React Native. Can be used as an alternative backend to LevelUP.
+
 ### [indexedup](https://github.com/ricardobeat/indexedup)
 
 Another implementation of the LevelUP API sitting in front of **IndexedDB in browsers**.
