@@ -681,3 +681,7 @@ A LevelDB GUI. Includes simple data visualization tools.
 ### [levelhud](https://github.com/ricardobeat/levelhud)
 
 LevelDB GUI with an interactive console.
+
+### [level-benchmarks](https://www.npmjs.com/package/level-benchmarks)
+
+Run benchmarks against levelup-compatible engines
