@@ -642,6 +642,10 @@ A module to remove the old indexes in the same batch as the new ones are inserte
 
 Index properties of items that live in a tree of materialized paths
 
+### [level-lru-cache](https://github.com/kemitchell/level-lru-cache.js)
+
+Simple LRU cache
+
 <a name="write-streams"></a>
 ## write-streams
 
