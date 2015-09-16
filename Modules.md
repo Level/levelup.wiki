@@ -96,6 +96,10 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 Another implementation of the LevelUP API sitting in front of **IndexedDB in browsers**.
 
+### [FruitDOWN](https://github.com/nolanlawson/fruitdown)
+
+Yet another IndexedDB LevelUP implementation, but optimized to run in every IndexedDB version, including Apple's.
+
 ### [MemDOWN](https://github.com/rvagg/node-memdown)
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
