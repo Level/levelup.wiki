@@ -5,7 +5,7 @@
  - **[Storage back-ends](#storage)** - Alternative storage back-ends for LevelUP
  - **[Plugins](#plugins)** - extending LevelUP
    - ***[Replication](#replication)***
- - **[Modules](#modules)** - using LevelUP or providing external utilities for LevelUP
+ - **[Modules](#modules-1)** - using LevelUP or providing external utilities for LevelUP
  - **[write-streams](#write-streams)** - write stream implementations for writing data to LevelUP
  - **[Tools](#tools)** - LevelUP / LevelDB related tools and utilities
 
