@@ -151,6 +151,10 @@ A Node.js [RocksDB](http://rocksdb.org/) binding, LevelDOWN-compatible.
 
 A LevelDOWN-compatible Node.js binding for [Basho's LevelDB fork](https://github.com/basho/leveldb) (which is used in Riak).
 
+### [cachedown](https://github.com/mvayngrib/cachedown)
+
+An implementation of the LevelDOWN API that wraps another leveldown instance with an lru-cache for faster gets/puts
+
 <a name="plugins"></a>
 ## Plugins
 
