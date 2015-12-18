@@ -507,17 +507,13 @@ See also [Level TTL](#Level TTL).
 
 ### Replication
 
-### [level-replicate](https://github.com/dominictarr/level-replicate)
-
-master-master replication with levelup. Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
-
-### [level-replicator](https://github.com/hij1nx/level-replicator)
-
-master-master replication, same goal as `level-replicate` but different approach.
-
 ### [level-2pc](https://github.com/hij1nx/level-2pc)
 
 A two-phase commit protocol.
+
+### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
+
+Replicate from CouchDB to LevelDB.
 
 ### [level-master](https://github.com/dominictarr/level-master)
 
@@ -528,9 +524,13 @@ Master-Slave replication for LevelUP.
 Uses [merkle-trees](http://en.wikipedia.org/wiki/Merkle_tree) to replicate data sets.
 Data must be sets, and currently, deletes are not supported.
 
-### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
+### [level-replicate](https://github.com/dominictarr/level-replicate)
 
-Replicate from CouchDB to LevelDB.
+master-master replication with levelup. Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
+
+### [level-replicator](https://github.com/hij1nx/level-replicator)
+
+master-master replication, same goal as `level-replicate` but different approach.
 
 
 
