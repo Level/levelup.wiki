@@ -756,23 +756,22 @@ Simple LRU cache
 <a name="write-streams"></a>
 ## write-streams
 
+### [level-batch-stream](https://github.com/jcrugzz/level-batch-stream)
+
+A stream interface for executing batches into any `levelup` instance passed in. Expects a stream of arrays or single of batch objects (e.g `{ type: put, key: 'hello', value: 'world' }`). Best when used in conjunction with [`batch-stream`](https://github.com/segmentio/batch-stream) for tweaking batch size and [`concurrent-writable`](https://github.com/jcrugzz/concurrent-writable) to tweak the concurrent writes to the database.
+
 ### [level-write-stream](https://github.com/Raynos/level-write-stream)
 
 The `db.createWriteStream()` interface factored out into a separate module. Only requires
 `db.put()` and `db.batch()`. Useful to implement a LevelUP style interface or with
 [LevelDOWN](https://github.com/rvagg/node-leveldown)
 
-### [level-ws](https://github.com/Level/level-ws)
-
-`level-ws` was extracted from the core LevelUP at version 0.18.0 and provides the most basic general-case WriteStream for LevelUP.
-
-### [level-batch-stream](https://github.com/jcrugzz/level-batch-stream)
-
-A stream interface for executing batches into any `levelup` instance passed in. Expects a stream of arrays or single of batch objects (e.g `{ type: put, key: 'hello', value: 'world' }`). Best when used in conjunction with [`batch-stream`](https://github.com/segmentio/batch-stream) for tweaking batch size and [`concurrent-writable`](https://github.com/jcrugzz/concurrent-writable) to tweak the concurrent writes to the database.
-
 ### [level-writestream](https://github.com/pgte/level-writestream)
 
 Streams2-compliant write stream for LevelUP.
+
+### [level-ws](https://github.com/Level/level-ws)
+`level-ws` was extracted from the core LevelUP at version 0.18.0 and provides the most basic general-case WriteStream for LevelUP.
 
 
 
@@ -792,18 +791,18 @@ Streams2-compliant write stream for LevelUP.
 
 A CLI REPL interface for LevelDB. Useful for exploring your LevelDB stores.
 
+### [level-benchmarks](https://www.npmjs.com/package/level-benchmarks)
+
+Run benchmarks against levelup-compatible engines
+
 ### [leveldb-repl](https://github.com/lapwinglabs/leveldb-repl)
 
 Super simple REPL for LevelDB. Supports filter globbing.
-
-### [levelweb](https://github.com/hij1nx/levelui)
-
-A LevelDB GUI. Includes simple data visualization tools.
 
 ### [levelhud](https://github.com/ricardobeat/levelhud)
 
 LevelDB GUI with an interactive console.
 
-### [level-benchmarks](https://www.npmjs.com/package/level-benchmarks)
+### [levelweb](https://github.com/hij1nx/levelui)
 
-Run benchmarks against levelup-compatible engines
+A LevelDB GUI. Includes simple data visualization tools.
