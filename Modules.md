@@ -203,6 +203,178 @@ An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://
 
 **Plugins** extend LevelUP in some way, providing additional functionality beyond that provided by the core.
 
+
+
+### [byteup](https://github.com/eugeneware/byteup)
+
+Adds the awesome [bytewise](https://github.com/deanlandolt/bytewise) sortable javascript type encoding as a native encoding for LevelUP.
+
+### [bytewise](https://github.com/deanlandolt/bytewise)
+
+A binary serialization which sorts bytewise for arbitrarily complex data structures, respecting typewise structured sorting efficiently.
+
+### [changeset](https://github.com/eugeneware/changeset)
+
+Library to diff JSON objects into atomic put and delete operations, and apply change sets to objects. Useful with Levelup/LevelDB object synchronization. 
+
+### [jsonquery](https://npmjs.org/package/jsonquery)
+
+Query your levelup instances with node.js streams with the mongodb query API.
+
+``` js
+myJSONStream()
+.pipe(jsonquery({ val: { $and: [ { $gt: 970 }, { $gt: 950 } ] } })
+.on('data', console.log);
+```
+
+### [jsonquery-engine](https://github.com/eugeneware/jsonquery-engine)
+
+A full MongoDB query language implementation with INDEXES for querying your levelup/leveldb database.
+
+``` js
+// uses indexes
+db.ensureIndex('tags');
+db.ensureIndex('num');
+db.query({ $and: [ { tags: 'tag1' }, { num: { $lt: 100 } } ] }); // results stream
+```
+
+### [Level TTL](https://github.com/rvagg/node-level-ttl)
+
+Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries will be automatically cleared after the specified number of milliseconds.
+
+See also [Tiny Level TTL](#Tiny Level TTL).
+
+### [level-autotable](https://github.com/santoshrajan/levelup-autotable)
+
+Auto incrementing keys. Read, write, delete fields in a record individually. Read, write, delete records.  
+
+### [level-cache](https://github.com/Raynos/level-cache)
+
+A caching module you can place in front of a levelup database. It will cache a subset of the database in an in-memory LRU cache based on configuration. It has an optional synchronous API which will return from the cache only.
+
+level-cache also doubles as in memory implementation of the LevelUP interface so that it can be used in unit tests or other situations where you want mocks.
+
+### [level-capped](https://github.com/juliangruber/level-capped)
+
+Capped collections.
+
+### [level-cbatch](https://github.com/kesla/level-cbatch)
+
+Provides a chainable API for `db.batch()` 
+
+```js
+db.cbatch()
+    .put('foo', 'bar')
+    .del('hello')
+    .exec(callback)
+```
+
+*Note: this functionality is now provided by LevelUP core**
+
+### [level-delete-range](https://github.com/Raynos/level-delete-range)
+
+Delete a continuous range of keys on a LevelDB.
+
+```js
+deleteRange(db, {
+    start: "foo:"
+    , end: "foo;"
+}, cb)
+```
+
+### [level-hooks](https://github.com/dominictarr/level-hooks)
+
+Implements a hook mechanism that allows you to intercept put, delete and batch operations on a db. You can then turn those operations into batches.
+
+Useful if you want to turn a put into an atomic batch for say an automatic map operation.
+
+*It is recommended that you use use level-sublevel instead of level-hooks directly*
+
+### [level-indico](https://github.com/mariocasciaro/level-indico)
+
+Yet another indexing plugin for your LevelDB. By providing only a low-level querying mechanism it gives you the power to build more complicated and optimized queries on top of it.
+
+### [level-inverted-index](https://github.com/dominictarr/level-inverted-index)
+
+Create an inverted index for full-text search.
+
+
+### [level-livefeed](https://github.com/Raynos/level-livefeed)
+
+A live query of a range in LevelDB. Returns a [streams2](https://github.com/isaacs/readable-stream) stream
+
+```js
+var stream = livefeed(db, { start: "foo:", end: "foo;" })
+```
+
+### [level-live-stream](https://github.com/dominictarr/level-live-stream)
+
+Like `db.createReadStream()` except it's live / tailable. i.e. instead of ending, it will stay open and stream changes to the database as they are inserted.
+
+### [level-map-merge](https://github.com/dominictarr/level-map-merge)
+
+Like a map-reduce but simpler. Has a batch component that runs periodically, and a real-time component that fills in the gaps. Good for generating inverted indexes.
+
+### [level-mapped-index](https://github.com/rvagg/node-level-mapped-index)
+
+Indexes for LevelUP built on [map-reduce](https://github.com/dominictarr/map-reduce). Uses a custom indexing function for each index to parse and record index values for each entry. Provides `getBy(index, value, function (err, data) {})` and `createIndexedStream(index, value)` methods on your LevelUP instance which return lists of the original entries indexed for those index/value combinations.
+
+### [Level-Multiply](https://github.com/rvagg/node-level-multiply)
+
+Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiple keys & values:
+
+```js
+  db.put({ foo: 'bar', boom: 'bang', whoa: 'dude' }, function (err) { /* .. */ })
+
+  db.get([ 'foo', 'boom', 'whoa', 'wha' ], function (err, data) { /* .. */ })
+
+  db.del([ 'foo', 'boom', 'whoa', 'wha' ], function (err) { /* .. */ })
+```
+
+### [level-namespace](https://github.com/kesla/level-namespace)
+
+Split your db up into multiple namespaces. Returns a LevelUP style db object put every key is automatically namespaced.
+
+### [level-push](https://github.com/maiah/level-push)
+
+Saves JSON to your LevelDB using `level-set` with auto-generated UUID.
+
+### [level-queryengine](https://github.com/eugeneware/level-queryengine)
+
+A generic pluggable query-engine system (that supports indexes) for levelup/leveldb databases. 
+
+### [level-range](https://github.com/juliangruber/level-range)
+
+Find all K/V-pairs prefixed by a certain key.
+
+```js
+range(db, 'bucket:%s:', 'bucket-name').pipe(...)
+```
+
+### [level-schedule](https://github.com/juliangruber/level-schedule)
+
+A durable job scheduler.
+
+### [level-scuttlebutt](https://github.com/dominictarr/level-scuttlebutt#level-scuttlebutt)
+
+Persists and query scuttlebutt documents in LevelDB.
+
+### [level-set](https://github.com/maiah/level-set)
+
+Saves JSON to your LevelDB. Converting your JSON to LevelDB key-value pair data structure.
+
+### [level-static](https://github.com/dominictarr/level-static)
+
+Use LevelDB as a static file server.
+
+### [level-stay](https://github.com/juliangruber/level-stay)
+
+An alternative approach to storing scuttlebutts in LevelDB.
+
+### [level-store](https://github.com/juliangruber/level-store)
+
+A streaming storage engine based on LevelDB.
+
 ### [level-subkey](https://github.com/snowyu/level-subkey)
 
 The level-subkey use the path to separate sections of levelup, with hooks!
@@ -223,53 +395,29 @@ animal.put("../plant/cucumber", value, function (err) {}) //=plant.put("cucumber
 
 Adds the ability to create subsections that present the same API as LevelUP, but only write/read to a prefixed section, or bucket, of the key-space. Each section also has `level-hooks` installed.
 
-### [level-hooks](https://github.com/dominictarr/level-hooks)
+### [level-superlevel](https://github.com/randymized/level-superlevel)
 
-
-Implements a hook mechanism that allows you to intercept put, delete and batch operations on a db. You can then turn those operations into batches.
-
-Useful if you want to turn a put into an atomic batch for say an automatic map operation.
-
-*It is recommended that you use use level-sublevel instead of level-hooks directly*
-
-### [level-live-stream](https://github.com/dominictarr/level-live-stream)
-
-Like `db.createReadStream()` except it's live / tailable. i.e. instead of ending, it will stay open and stream changes to the database as they are inserted.
-
-### [level-livefeed](https://github.com/Raynos/level-livefeed)
-
-A live query of a range in LevelDB. Returns a [streams2](https://github.com/isaacs/readable-stream) stream
-
-```js
-var stream = livefeed(db, { start: "foo:", end: "foo;" })
-```
-
-### [level-delete-range](https://github.com/Raynos/level-delete-range)
-
-Delete a continuous range of keys on a LevelDB.
-
-```js
-deleteRange(db, {
-    start: "foo:"
-    , end: "foo;"
-}, cb)
-```
-
-### [level-namespace](https://github.com/kesla/level-namespace)
-
-Split your db up into multiple namespaces. Returns a LevelUP style db object put every key is automatically namespaced.
-
-### [level-scuttlebutt](https://github.com/dominictarr/level-scuttlebutt#level-scuttlebutt)
-
-Persists and query scuttlebutt documents in LevelDB.
-
-### [level-stay](https://github.com/juliangruber/level-stay)
-
-An alternative approach to storing scuttlebutts in LevelDB.
+Sublevel partitions the database.  Superlevel adds a super level to the root partition that allows accessing the entire database. This allows things like discovering sublevels and browsing the database content without knowledge of the sublevel structure.
 
 ### [level-trigger](https://github.com/dominictarr/level-trigger)
 
 Triggers for LevelUP. Runs an async job when a key changes. All jobs will eventually run, even across restarts!
+
+### [level-updater](https://github.com/hughsk/level-updater)
+
+Update keys without overlapping changes - makes it possible to implement an "atomic" incrementer, JSON merger, etc.
+
+### [level-version](https://github.com/brycebaril/level-version)
+
+Automatically versioned data on put. Either specify the version going in or allow it to be timestamped. By default operations act on the most recent data, or you can stream the history of a single key.
+
+### [levelplus](https://npmjs.org/package/levelplus)
+
+Adds atomic updates, increments, array pushes, set additions, and user-defined atomic operations to LevelUP.
+
+### [levels](https://github.com/eugeneware/levels)
+
+levels is a light-weight LevelDB full text search for node.js (Port of TJ's [reds](https://github.com/visionmedia/reds) redis search engine to levelup)
 
 ### [map-reduce](https://github.com/dominictarr/map-reduce)
 
@@ -281,28 +429,9 @@ The map reduces are incremental, and you can query the results in real-time
 
 Extends map-reduce and level-mapped-index to provide easy to setup chained map reduce. An example use case is to find the top 10 values after a reduce.
 
-### [level-map-merge](https://github.com/dominictarr/level-map-merge)
+### [msgpackup](https://github.com/eugeneware/msgpackup)
 
-Like a map-reduce but simpler. Has a batch component that runs periodically, and a real-time component that fills in the gaps. Good for generating inverted indexes.
-
-### [level-inverted-index](https://github.com/dominictarr/level-inverted-index)
-
-Create an inverted index for full-text search.
-
-### [level-queryengine](https://github.com/eugeneware/level-queryengine)
-
-A generic pluggable query-engine system (that supports indexes) for levelup/leveldb databases. 
-
-### [jsonquery-engine](https://github.com/eugeneware/jsonquery-engine)
-
-A full MongoDB query language implementation with INDEXES for querying your levelup/leveldb database.
-
-``` js
-// uses indexes
-db.ensureIndex('tags');
-db.ensureIndex('num');
-db.query({ $and: [ { tags: 'tag1' }, { num: { $lt: 100 } } ] }); // results stream
-```
+Adds the [msgpack](https://github.com/msgpack/msgpack) more efficient JSON serialization format as a native encoding for LevelUP.
 
 ### [path-engine](https://github.com/eugeneware/path-engine)
 
@@ -312,144 +441,6 @@ Query your levelup/leveldb engine using a javascript property path array syntax 
 db.ensureIndex('car.make');
 db.query(['car', 'make', 'Toyota']); // results stream
 ```
-
-### [subindex](https://github.com/eugeneware/subindex)
-
-Generic pluggable indexing system for leveldb/levelup.
-``` js
-db.ensureIndex('car.make');
-db.getBy('car.make', 'Toyota');
-db.dropIndex('car.make');
-```
-
-### [level-range](https://github.com/juliangruber/level-range)
-
-Find all K/V-pairs prefixed by a certain key.
-
-```js
-range(db, 'bucket:%s:', 'bucket-name').pipe(...)
-```
-
-### [level-store](https://github.com/juliangruber/level-store)
-
-A streaming storage engine based on LevelDB.
-
-### [level-static](https://github.com/dominictarr/level-static)
-
-Use LevelDB as a static file server.
-
-### [level-updater](https://github.com/hughsk/level-updater)
-
-Update keys without overlapping changes - makes it possible to implement an "atomic" incrementer, JSON merger, etc.
-
-### [level-schedule](https://github.com/juliangruber/level-schedule)
-
-A durable job scheduler.
-
-### [level-capped](https://github.com/juliangruber/level-capped)
-
-Capped collections.
-
-### [level-mapped-index](https://github.com/rvagg/node-level-mapped-index)
-
-Indexes for LevelUP built on [map-reduce](https://github.com/dominictarr/map-reduce). Uses a custom indexing function for each index to parse and record index values for each entry. Provides `getBy(index, value, function (err, data) {})` and `createIndexedStream(index, value)` methods on your LevelUP instance which return lists of the original entries indexed for those index/value combinations.
-
-### [Level-Multiply](https://github.com/rvagg/node-level-multiply)
-
-Overload LevelUP's `get()`, `put()` and `del()` so they *also* accept multiple keys & values:
-
-```js
-  db.put({ foo: 'bar', boom: 'bang', whoa: 'dude' }, function (err) { /* .. */ })
-
-  db.get([ 'foo', 'boom', 'whoa', 'wha' ], function (err, data) { /* .. */ })
-
-  db.del([ 'foo', 'boom', 'whoa', 'wha' ], function (err) { /* .. */ })
-```
-
-### [Level TTL](https://github.com/rvagg/node-level-ttl)
-
-Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries will be automatically cleared after the specified number of milliseconds.
-
-### [Tiny Level TTL](https://github.com/ArtskydJ/tiny-level-ttl)
-
-A levelup plugin that enforces a time to live (TTL) on a given (sub)database. Supports `level-sublevel` 5 & 6, and `level-spaces`. Also respects `level-lock` locks.
-
-### [level-autotable](https://github.com/santoshrajan/levelup-autotable)
-
-Auto incrementing keys. Read, write, delete fields in a record individually. Read, write, delete records.  
-
-### [bytewise](https://github.com/deanlandolt/bytewise)
-
-A binary serialization which sorts bytewise for arbitrarily complex data structures, respecting typewise structured sorting efficiently.
-
-### [byteup](https://github.com/eugeneware/byteup)
-
-Adds the awesome [bytewise](https://github.com/deanlandolt/bytewise) sortable javascript type encoding as a native encoding for LevelUP.
-
-### [msgpackup](https://github.com/eugeneware/msgpackup)
-
-Adds the [msgpack](https://github.com/msgpack/msgpack) more efficient JSON serialization format as a native encoding for LevelUP.
-
-### [changeset](https://github.com/eugeneware/changeset)
-
-Library to diff JSON objects into atomic put and delete operations, and apply change sets to objects. Useful with Levelup/LevelDB object synchronization. 
-
-### [jsonquery](https://npmjs.org/package/jsonquery)
-
-Query your levelup instances with node.js streams with the mongodb query API.
-
-``` js
-myJSONStream()
-.pipe(jsonquery({ val: { $and: [ { $gt: 970 }, { $gt: 950 } ] } })
-.on('data', console.log);
-```
-
-### [levelplus](https://npmjs.org/package/levelplus)
-
-Adds atomic updates, increments, array pushes, set additions, and user-defined atomic operations to LevelUP.
-
-### [levels](https://github.com/eugeneware/levels)
-
-levels is a light-weight LevelDB full text search for node.js (Port of TJ's [reds](https://github.com/visionmedia/reds) redis search engine to levelup)
-
-### [level-cache](https://github.com/Raynos/level-cache)
-
-A caching module you can place in front of a levelup database. It will cache a subset of the database in an in-memory LRU cache based on configuration. It has an optional synchronous API which will return from the cache only.
-
-level-cache also doubles as in memory implementation of the LevelUP interface so that it can be used in unit tests or other situations where you want mocks.
-
-### [level-cbatch](https://github.com/kesla/level-cbatch)
-
-Provides a chainable API for `db.batch()` 
-
-```js
-db.cbatch()
-    .put('foo', 'bar')
-    .del('hello')
-    .exec(callback)
-```
-
-*Note: this functionality is now provided by LevelUP core**
-
-### [level-set](https://github.com/maiah/level-set)
-
-Saves JSON to your LevelDB. Converting your JSON to LevelDB key-value pair data structure.
-
-### [level-push](https://github.com/maiah/level-push)
-
-Saves JSON to your LevelDB using `level-set` with auto-generated UUID.
-
-### [level-indico](https://github.com/mariocasciaro/level-indico)
-
-Yet another indexing plugin for your LevelDB. By providing only a low-level querying mechanism it gives you the power to build more complicated and optimized queries on top of it.
-
-### [level-superlevel](https://github.com/randymized/level-superlevel)
-
-Sublevel partitions the database.  Superlevel adds a super level to the root partition that allows accessing the entire database. This allows things like discovering sublevels and browsing the database content without knowledge of the sublevel structure.
-
-### [level-version](https://github.com/brycebaril/level-version)
-
-Automatically versioned data on put. Either specify the version going in or allow it to be timestamped. By default operations act on the most recent data, or you can stream the history of a single key.
 
 ### [q-level](https://github.com/mvayngrib/q-level)
 
@@ -471,6 +462,39 @@ db.batch([
     return db.close()
   })
 ```
+
+
+### [subindex](https://github.com/eugeneware/subindex)
+
+Generic pluggable indexing system for leveldb/levelup.
+``` js
+db.ensureIndex('car.make');
+db.getBy('car.make', 'Toyota');
+db.dropIndex('car.make');
+```
+
+### [Tiny Level TTL](https://github.com/ArtskydJ/tiny-level-ttl)
+
+A levelup plugin that enforces a time to live (TTL) on a given (sub)database. Supports `level-sublevel` 5 & 6, and `level-spaces`. Also respects `level-lock` locks.
+
+See also [Level TTL](#Level TTL).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
