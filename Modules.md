@@ -103,86 +103,90 @@ skeyma turns a ES6-like template string (like `${forumId}/${postId}`) into parse
 <a name="storage"></a>
 ## Storage back-ends
 
-[LevelUP](https://github.com/rvagg/node-levelup) is designed to allow swappable storage back-ends using the `'db'` option.
-
-### [LevelDOWN](https://github.com/rvagg/node-leveldown)
-
-A pure C++ LevelDB binding, exposing raw LevelDB operations. The default storage engine installed when you `npm install level`. Also the default engine that [LevelUP](https://github.com/rvagg/node-levelup) looks for when you don't provide a `'db'` option.
-
-### [level.js](https://github.com/maxogden/level.js)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) sitting in front of **IndexedDB in browsers**. Can be used as an alternative backend to LevelUP.
-
-### [localstorage-down](https://github.com/No9/localstorage-down)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilizes localStorage. Supports Android, iOS, and Blackberry via PhoneGap. Can be used as an alternative backend to LevelUP.
-
 ### [asyncstorage-down](https://github.com/tradle/asyncstorage-down)
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilizes AsyncStorage from React Native. Can be used as an alternative backend to LevelUP.
-
-### [indexedup](https://github.com/ricardobeat/indexedup)
-
-Another implementation of the LevelUP API sitting in front of **IndexedDB in browsers**.
-
-### [FruitDOWN](https://github.com/nolanlawson/fruitdown)
-
-Yet another IndexedDB LevelUP implementation, but optimized to run in every IndexedDB version, including Apple's.
-
-### [MemDOWN](https://github.com/rvagg/node-memdown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
-
-### [jsondown](https://github.com/toolness/jsondown)
-
-A drop-in replacement for LevelDOWN that writes to a JSON file on disk. It also retains the contents of the entire JSON file in memory, so it's only really useful for debugging purposes and/or very small data stores that need just a pinch of persistence.
-
-### [MysqlDOWN](https://github.com/kesla/mysqldown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a mysql backend.
 
 ### [azureleveldown](https://github.com/richorama/azureleveldown)
 
 An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using Windows Azure Table Storage.
 
-### [SQLdown](https://github.com/calvinmetcalf/SQLdown)
 
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that can use sqlite3, postgres, mysql, or websql as a backend, uses [knex](https://github.com/tgriesser/knex).
+### [cachedown](https://github.com/mvayngrib/cachedown)
 
-### [RiakDOWN](https://github.com/nlf/riakdown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [riakpbc](https://github.com/nlf/riakpbc) backend.
-
-### [RedisDOWN](https://github.com/hmalphettes/redisdown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [redis](http://redis.io) backend.
-
-### [MedeaDOWN](https://github.com/kesla/medeadown)
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using [medea](https://github.com/argo/medea) as the backend.
+An implementation of the LevelDOWN API that wraps another leveldown instance with an lru-cache for faster gets/puts
 
 ### [dynamo-down](https://github.com/jed/dynamo-down)
 
 An implementation of the LevelDOWN API using AWS's [DynamoDB](http://aws.amazon.com/dynamodb) as the backend.
 
-### [MongoDOWN](https://github.com/watson/mongodown)
+### [FruitDOWN](https://github.com/nolanlawson/fruitdown)
 
-A drop-in replacement for LevelDOWN that runs on MongoDB.
+Yet another IndexedDB LevelUP implementation, but optimized to run in every IndexedDB version, including Apple's.
 
-### [sheet-down](https://github.com/jed/sheet-down)
+### [indexedup](https://github.com/ricardobeat/indexedup)
 
-The LevelDOWN API over [Google Sheets](https://docs.google.com/spreadsheets).
+Another implementation of the LevelUP API sitting in front of **IndexedDB in browsers**.
 
-### [rocksdb](https://www.npmjs.com/package/rocksdb)
+### [jsondown](https://github.com/toolness/jsondown)
 
-A Node.js [RocksDB](http://rocksdb.org/) binding, LevelDOWN-compatible.
+A drop-in replacement for LevelDOWN that writes to a JSON file on disk. It also retains the contents of the entire JSON file in memory, so it's only really useful for debugging purposes and/or very small data stores that need just a pinch of persistence.
+
+### [level.js](https://github.com/maxogden/level.js)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) sitting in front of **IndexedDB in browsers**. Can be used as an alternative backend to LevelUP.
+
+### [LevelDOWN](https://github.com/rvagg/node-leveldown)
+
+A pure C++ LevelDB binding, exposing raw LevelDB operations. The default storage engine installed when you `npm install level`. Also the default engine that [LevelUP](https://github.com/rvagg/node-levelup) looks for when you don't provide a `'db'` option.
 
 ### [leveldown-basho](https://www.npmjs.com/package/leveldown-basho)
 
 A LevelDOWN-compatible Node.js binding for [Basho's LevelDB fork](https://github.com/basho/leveldb) (which is used in Riak).
 
-### [cachedown](https://github.com/mvayngrib/cachedown)
+### [LevelUP](https://github.com/rvagg/node-levelup) 
 
-An implementation of the LevelDOWN API that wraps another leveldown instance with an lru-cache for faster gets/puts
+Designed to allow swappable storage back-ends using the `'db'` option.
+
+### [localstorage-down](https://github.com/No9/localstorage-down)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilizes localStorage. Supports Android, iOS, and Blackberry via PhoneGap. Can be used as an alternative backend to LevelUP.
+
+### [MedeaDOWN](https://github.com/kesla/medeadown)
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using [medea](https://github.com/argo/medea) as the backend.
+
+### [MemDOWN](https://github.com/rvagg/node-memdown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
+
+### [MongoDOWN](https://github.com/watson/mongodown)
+
+A drop-in replacement for LevelDOWN that runs on MongoDB.
+
+### [MysqlDOWN](https://github.com/kesla/mysqldown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a mysql backend.
+
+### [RedisDOWN](https://github.com/hmalphettes/redisdown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [redis](http://redis.io) backend.
+
+### [RiakDOWN](https://github.com/nlf/riakdown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [riakpbc](https://github.com/nlf/riakpbc) backend.
+
+### [rocksdb](https://www.npmjs.com/package/rocksdb)
+
+A Node.js [RocksDB](http://rocksdb.org/) binding, LevelDOWN-compatible.
+
+### [sheet-down](https://github.com/jed/sheet-down)
+
+The LevelDOWN API over [Google Sheets](https://docs.google.com/spreadsheets).
+
+### [SQLdown](https://github.com/calvinmetcalf/SQLdown)
+
+An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that can use sqlite3, postgres, mysql, or websql as a backend, uses [knex](https://github.com/tgriesser/knex).
+
 
 
 
