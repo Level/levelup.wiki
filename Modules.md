@@ -9,40 +9,30 @@
  - **[write-streams](#write-streams)** - write stream implementations for writing data to LevelUP
  - **[Tools](#tools)** - LevelUP / LevelDB related tools and utilities
 
+
+
+
+
+
+
+
+
+
+
 <a name="databases"></a>
 ## Complete databases
-
-### [tacodb](https://github.com/dominictarr/tacodb)
-
-A responsive, Node.js-style database ideal for realtime data. Highly modular and adaptable, allowing extension with the level* module ecosystem.
 
 ### [couchup](https://github.com/mikeal/couchup)
 
 A CouchDB implementation on top of LevelUP.
 
-### [LevelGraph](https://github.com/mcollina/node-levelgraph)
+### [dat](https://github.com/maxogden/dat)
 
-A Graph database built on top of LevelUP with pattern-matching and join support.
+Dat is a built on top of LevelDB and lets you build streaming data pipelines that can be shared and replicated by others.
 
 ### [firedup](https://github.com/eugeneware/firedup)
 
 A node.js implementation of firebase based on leveldb/levelup
-
-### [pushdb](https://github.com/mikeal/pushdb)
-
-A programmable database with document storage and unique indexing capabilities.
-
-### [PouchDB](http://pouchdb.com/)
-
-PouchDB is a JavaScript library that allows you to store and query data offline, and then sync with CouchDB when online. Uses LevelUP when run in Node, and [can use any *DOWN adapter](http://pouchdb.com/adapters.html#pouchdb_in_node_js) in the browser, in Node, or [as its own server](https://github.com/pouchdb/pouchdb-server).
-
-### [PlumbDB](https://github.com/maxogden/plumbdb)
-
-HTTP request handlers for building web services on top of LevelDB. *(Not in active development)*
-
-### [timestreamdb](https://github.com/brycebaril/timestreamdb)
-
-A full-featured timeseries database on top of LevelDB. Includes a library for streaming statistical operations on timeseries data including joins, aggregates, filters, and map-like operations.
 
 ### [len](https://github.com/binocarlos/len)
 
@@ -52,13 +42,43 @@ Len is a resource booking database using LevelDB for storage.  Useful for calend
 
 Lem is a telemetry storage database using LevelDB.  Keys are indexed by timestamp and you can read values in-between 2 points in time.
 
-### [dat](https://github.com/maxogden/dat)
+### [LevelGraph](https://github.com/mcollina/node-levelgraph)
 
-Dat is a built on top of LevelDB and lets you build streaming data pipelines that can be shared and replicated by others.
+A Graph database built on top of LevelUP with pattern-matching and join support.
 
 ### [LinvoDB](https://github.com/Ivshti/linvodb3)
 
 Persistent database on top of LevelUp for Node.js/NW.js with MongoDB-style queries, Mongoose-like models and a map/reduce system.
+
+### [PlumbDB](https://github.com/maxogden/plumbdb)
+
+HTTP request handlers for building web services on top of LevelDB. *(Not in active development)*
+
+### [PouchDB](http://pouchdb.com/)
+
+PouchDB is a JavaScript library that allows you to store and query data offline, and then sync with CouchDB when online. Uses LevelUP when run in Node, and [can use any *DOWN adapter](http://pouchdb.com/adapters.html#pouchdb_in_node_js) in the browser, in Node, or [as its own server](https://github.com/pouchdb/pouchdb-server).
+
+### [pushdb](https://github.com/mikeal/pushdb)
+
+A programmable database with document storage and unique indexing capabilities.
+
+### [tacodb](https://github.com/dominictarr/tacodb)
+
+A responsive, Node.js-style database ideal for realtime data. Highly modular and adaptable, allowing extension with the level* module ecosystem.
+
+### [timestreamdb](https://github.com/brycebaril/timestreamdb)
+
+A full-featured timeseries database on top of LevelDB. Includes a library for streaming statistical operations on timeseries data including joins, aggregates, filters, and map-like operations.
+
+
+
+
+
+
+
+
+
+
 
 <a name="orms"></a>
 ## ORMs
@@ -70,6 +90,15 @@ Dulcimer allows you define JSON models and then helps you manage indexes, childr
 ### [skeyma](https://github.com/jed/skeyma)
 
 skeyma turns a ES6-like template string (like `${forumId}/${postId}`) into parse/serialize stream transforms that convert objects like `{forumId, postId, text}` into KV objects like `{key, text}` and back.
+
+
+
+
+
+
+
+
+
 
 <a name="storage"></a>
 ## Storage back-ends
@@ -154,6 +183,16 @@ A LevelDOWN-compatible Node.js binding for [Basho's LevelDB fork](https://github
 ### [cachedown](https://github.com/mvayngrib/cachedown)
 
 An implementation of the LevelDOWN API that wraps another leveldown instance with an lru-cache for faster gets/puts
+
+
+
+
+
+
+
+
+
+
 
 <a name="plugins"></a>
 ## Plugins
@@ -429,6 +468,15 @@ db.batch([
   })
 ```
 
+
+
+
+
+
+
+
+
+
 ### Replication
 
 ### [level-replicate](https://github.com/dominictarr/level-replicate)
@@ -455,6 +503,18 @@ Data must be sets, and currently, deletes are not supported.
 ### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
 
 Replicate from CouchDB to LevelDB.
+
+
+
+
+
+
+
+
+
+
+
+
 
 <a name="modules"></a>
 ## Modules
@@ -654,6 +714,17 @@ Index properties of items that live in a tree of materialized paths
 
 Simple LRU cache
 
+
+
+
+
+
+
+
+
+
+
+
 <a name="write-streams"></a>
 ## write-streams
 
@@ -674,6 +745,17 @@ A stream interface for executing batches into any `levelup` instance passed in. 
 ### [level-writestream](https://github.com/pgte/level-writestream)
 
 Streams2-compliant write stream for LevelUP.
+
+
+
+
+
+
+
+
+
+
+
 
 <a name="tools"></a>
 ## Tools
