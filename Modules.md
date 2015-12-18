@@ -549,6 +549,10 @@ master-master replication, same goal as `level-replicate` but different approach
 
 **Modules** use LevelUP in some way, or provide useful external functionality, rather than specifically extending it.
 
+### [gun-level](https://github.com/PsychoLlama/gun-level)
+
+Sync graph-style data real-time between browsers and servers.
+
 ### [multilevel](https://github.com/juliangruber/multilevel)
 
 Expose a LevelDB over the network.
