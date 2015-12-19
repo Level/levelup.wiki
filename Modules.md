@@ -549,174 +549,145 @@ master-master replication, same goal as `level-replicate` but different approach
 
 **Modules** use LevelUP in some way, or provide useful external functionality, rather than specifically extending it.
 
+### [cursor](https://github.com/kordon/cursor)
+
+stream cursor to iterate through a ReadStream / KeyStream / ValueStream. e.g. `db.createReadStream().pipe(cursor.all(function (e, data) {}))`
+
 ### [gun-level](https://github.com/PsychoLlama/gun-level)
 
 Sync graph-style data real-time between browsers and servers.
-
-### [multilevel](https://github.com/juliangruber/multilevel)
-
-Expose a LevelDB over the network.
-
-### [level-party](https://github.com/substack/level-party)
-
-Open a leveldb handle multiple times.
-
-### [multilevel-http](https://github.com/juliangruber/multilevel-http)
-
-Access a LevelDB instance from multiple processes via HTTP.
 
 ### [inverted-index](https://github.com/kordon/inverted)
 
 Inverted index built upon LevelUP
 
-### [level-encoding](https://github.com/Raynos/level-encoding)
+### [level-array](https://github.com/juliangruber/level-array)
 
-Implements the encoding logic of a LevelUP-style database interface.
-
-### [string-range](https://github.com/dominictarr/string-range)
-
-Manipulate string ranges for `db.createReadStream()` 
-
-### [range-bucket](https://github.com/dominictarr/range-bucket)
-
-Small module to define a range of keys to use a LevelDB keys.
-
-### [range-index](https://github.com/kordon/range)
-
-Range indexes for LevelDB
-
-### [level-session](https://github.com/rvagg/node-level-session)
-
-Framework-agnostic, LevelDB-backed web server session manager.
-
-### [pull-level](https://github.com/dominictarr/pull-level)
-
-[pull-stream](https://github.com/dominictarr/pull-stream) interface to LevelDB.
-(implement read streams, write streams, and realtime (tail/live) reads)
-
-### [cursor](https://github.com/kordon/cursor)
-
-stream cursor to iterate through a ReadStream / KeyStream / ValueStream. e.g. `db.createReadStream().pipe(cursor.all(function (e, data) {}))`
-
-### [suckit](https://github.com/deoxxa/suckit)
-
-Stream data into LevelDB via [level-store](https://github.com/juliangruber/level-store) over HTTP.
-
-### [level-serve](https://github.com/Wayla/level-serve)
-
-Streaming static file server based on LevelDB.
-
-### [levelup-iterator](https://github.com/mirkokiefer/levelup-iterator)
-
-Use async iterators instead of readable streams to traverse the database.
-
-### [level-object](https://github.com/juliangruber/level-object)
-
-Store objects in leveldb.
-
-### [level-fs](https://github.com/juliangruber/level-fs)
-
-Node's fs module with leveldb as backend
-
-### [level-paginate](https://github.com/juliangruber/level-paginate)
-
-Streaming pagination for leveldb.
-
-### [LevelTTLCache](https://github.com/rvagg/level-ttl-cache)
-
-A pass-through cache for arbitrary objects or binary data using LevelDB, expired by a TTL.
-
-### [level-places](https://github.com/Wayla/level-places)
-
-Store and retrieve places near a lat/long pair.
-
-### [level-nearby-stream](https://github.com/juliangruber/level-nearby-stream)
-
-Stream in nearby places using the browser's geolocation and level-places.
-
-### [level-geospatial](https://github.com/richorama/level-geospatial)
-
-Store key values pairs with lat/lon coordinates, and query using a radius.
-
-### [level-methods](https://github.com/Wayla/level-methods)
-
-Useful meta information about levelup methods.
-
-### [level-trie](https://github.com/juliangruber/level-trie)
-
-The TRIE data structure and search algorithm, on top of leveldb.
-
-### [level-socket](https://github.com/maxogden/level-socket)
-
-Backend server that exposes a level over authenticated cross domain websockets
-
-### [level-user](https://github.com/maxogden/level-user)
-
-Client side library for authenticating with and moving data over a level-socket
-
-### [level-reactive](https://github.com/juliangruber/level-reactive)
-
-Reactive templating for data stored in a LevelDB.
-
-### [MemDB](https://github.com/juliangruber/memdb)
-
-LevelUp + MemDown.
-
-### [level-live-cache](https://github.com/juliangruber/level-live-cache)
-
-An in-memory cache that keeps up to date with its source.
-
-### [level-co](https://github.com/juliangruber/level-co)
-
-LevelUP wrappers for co.
-
-### [level-list](https://github.com/juliangruber/level-list)
-
-Map lists of data stored in a LevelDB to DOM elements.
+The array datatype inside leveldb.
 
 ### [level-average](https://github.com/juliangruber/level-average)
 
 Calculate rolling averages in a LevelDB.
 
-### [level-jobs](https://github.com/pgte/level-jobs)
+### [level-co](https://github.com/juliangruber/level-co)
 
-Job Queue in LevelDB for Node.js.
-
-### [level-exists](https://github.com/juliangruber/level-exists)
-
-Check if a datum exists without reading its value.
-
-### [level-secondary](https://github.com/juliangruber/level-secondary)
-
-Create and query secondary indexes.
-
-### [level-sec](https://github.com/juliangruber/level-sec)
-
-High-level API for creating secondary indexes.
-
-### [level-mirror](https://github.com/juliangruber/level-mirror)
-
-Mirror and optionally transform data from one sublevel into another.
+LevelUP wrappers for co.
 
 ### [level-delete-stream](https://github.com/juliangruber/level-delete-stream)
 
 A deleteStream for LevelUp.
 
-### [level-array](https://github.com/juliangruber/level-array)
+### [level-encoding](https://github.com/Raynos/level-encoding)
 
-The array datatype inside leveldb.
+Implements the encoding logic of a LevelUP-style database interface.
+
+### [level-exists](https://github.com/juliangruber/level-exists)
+
+Check if a datum exists without reading its value.
+
+### [level-fs](https://github.com/juliangruber/level-fs)
+
+Node's fs module with leveldb as backend
+
+### [level-geospatial](https://github.com/richorama/level-geospatial)
+
+Store key values pairs with lat/lon coordinates, and query using a radius.
+
+### [level-index-update](https://github.com/binocarlos/level-index-update)
+
+A module to remove the old indexes in the same batch as the new ones are inserted
+
+### [level-jobs](https://github.com/pgte/level-jobs)
+
+Job Queue in LevelDB for Node.js.
+
+### [level-list](https://github.com/juliangruber/level-list)
+
+Map lists of data stored in a LevelDB to DOM elements.
+
+### [level-live-cache](https://github.com/juliangruber/level-live-cache)
+
+An in-memory cache that keeps up to date with its source.
+
+### [level-lru-cache](https://github.com/kemitchell/level-lru-cache.js)
+
+Simple LRU cache
+
+### [level-methods](https://github.com/Wayla/level-methods)
+
+Useful meta information about levelup methods.
+
+### [level-mirror](https://github.com/juliangruber/level-mirror)
+
+Mirror and optionally transform data from one sublevel into another.
 
 ### [level-move](https://github.com/juliangruber/level-move)
 
 Move a value to another key, inside a LevelDB.
 
+### [level-nearby-stream](https://github.com/juliangruber/level-nearby-stream)
+
+Stream in nearby places using the browser's geolocation and level-places.
+
+### [level-object](https://github.com/juliangruber/level-object)
+
+Store objects in leveldb.
+
+### [level-paginate](https://github.com/juliangruber/level-paginate)
+
+Streaming pagination for leveldb.
+
+### [level-party](https://github.com/substack/level-party)
+
+Open a leveldb handle multiple times.
+
+### [level-path-index](https://github.com/binocarlos/level-path-index)
+
+Index properties of items that live in a tree of materialized paths
+
+### [level-places](https://github.com/Wayla/level-places)
+
+Store and retrieve places near a lat/long pair.
+
 ### [level-queue-type](https://github.com/mcollina/level-queue-type)
 
 The queue datatype inside leveldb.
 
+### [level-reactive](https://github.com/juliangruber/level-reactive)
+
+Reactive templating for data stored in a LevelDB.
+
+### [level-sec](https://github.com/juliangruber/level-sec)
+
+High-level API for creating secondary indexes.
+
+### [level-secondary](https://github.com/juliangruber/level-secondary)
+
+Create and query secondary indexes.
+
+### [level-serve](https://github.com/Wayla/level-serve)
+
+Streaming static file server based on LevelDB.
+
+### [level-session](https://github.com/rvagg/node-level-session)
+
+Framework-agnostic, LevelDB-backed web server session manager.
+
+### [level-socket](https://github.com/maxogden/level-socket)
+
+Backend server that exposes a level over authenticated cross domain websockets
+
+### [level-sql](https://github.com/hij1nx/level-sql)
+
+An SQL front end for level-* databases.
+
 ### [level-sublevel-stream](https://github.com/juliangruber/level-sublevel-stream)
 
 Find all the sublevels of a given database, not requiring them to be in memory already.
+
+### [level-subtree](https://github.com/hij1nx/level-subtree)
+
+Generate a tree from the sublevels of a leveldb, useful when there is no manifest.
 
 ### [level-sum](https://github.com/juliangruber/level-sum)
 
@@ -726,25 +697,68 @@ Calculate sums in a LevelDB and get live updates.
 
 Geospatial indexing for GeoJSON in LevelDB
 
-### [level-subtree](https://github.com/hij1nx/level-subtree)
+### [level-trie](https://github.com/juliangruber/level-trie)
 
-Generate a tree from the sublevels of a leveldb, useful when there is no manifest.
+The TRIE data structure and search algorithm, on top of leveldb.
 
-### [level-sql](https://github.com/hij1nx/level-sql)
+### [level-user](https://github.com/maxogden/level-user)
 
-An SQL front end for level-* databases.
+Client side library for authenticating with and moving data over a level-socket
 
-### [level-index-update](https://github.com/binocarlos/level-index-update)
+### [levelup-iterator](https://github.com/mirkokiefer/levelup-iterator)
 
-A module to remove the old indexes in the same batch as the new ones are inserted
+Use async iterators instead of readable streams to traverse the database.
 
-### [level-path-index](https://github.com/binocarlos/level-path-index)
+### [LevelTTLCache](https://github.com/rvagg/level-ttl-cache)
 
-Index properties of items that live in a tree of materialized paths
+A pass-through cache for arbitrary objects or binary data using LevelDB, expired by a TTL.
 
-### [level-lru-cache](https://github.com/kemitchell/level-lru-cache.js)
+### [MemDB](https://github.com/juliangruber/memdb)
 
-Simple LRU cache
+LevelUp + MemDown.
+
+### [multilevel](https://github.com/juliangruber/multilevel)
+
+Expose a LevelDB over the network.
+
+### [multilevel-http](https://github.com/juliangruber/multilevel-http)
+
+Access a LevelDB instance from multiple processes via HTTP.
+
+### [pull-level](https://github.com/dominictarr/pull-level)
+
+[pull-stream](https://github.com/dominictarr/pull-stream) interface to LevelDB.
+(implement read streams, write streams, and realtime (tail/live) reads)
+
+### [range-bucket](https://github.com/dominictarr/range-bucket)
+
+Small module to define a range of keys to use a LevelDB keys.
+
+### [range-index](https://github.com/kordon/range)
+
+Range indexes for LevelDB
+
+### [string-range](https://github.com/dominictarr/string-range)
+
+Manipulate string ranges for `db.createReadStream()` 
+
+### [suckit](https://github.com/deoxxa/suckit)
+
+Stream data into LevelDB via [level-store](https://github.com/juliangruber/level-store) over HTTP.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
