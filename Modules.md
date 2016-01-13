@@ -244,6 +244,10 @@ Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries 
 
 See also [Tiny Level TTL](#Tiny Level TTL).
 
+### [level-atomics](https://github.com/IndigoUnited/node-level-atomics)
+
+Adds typical atomic operations, like `insert`, `replace` and `counter` (*increment*/*decrement*) to LevelDB, and adds capacity to multiple parallel operations, like *multi gets*, *multi inserts*, and so on.
+
 ### [level-autotable](https://github.com/santoshrajan/levelup-autotable)
 
 Auto incrementing keys. Read, write, delete fields in a record individually. Read, write, delete records.  
