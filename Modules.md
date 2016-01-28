@@ -62,6 +62,10 @@ PouchDB is a JavaScript library that allows you to store and query data offline,
 
 A programmable database with document storage and unique indexing capabilities.
 
+### [search-index](https://github.com/fergiemcdowall/search-index)
+
+A freetext search module for Node.js and browsers
+
 ### [tacodb](https://github.com/dominictarr/tacodb)
 
 A responsive, Node.js-style database ideal for realtime data. Highly modular and adaptable, allowing extension with the level* module ecosystem.
