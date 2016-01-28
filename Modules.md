@@ -64,7 +64,7 @@ A programmable database with document storage and unique indexing capabilities.
 
 ### [search-index](https://github.com/fergiemcdowall/search-index)
 
-A freetext search module for Node.js and browsers
+A persistent full text search engine for the browser and Node.js
 
 ### [tacodb](https://github.com/dominictarr/tacodb)
 
