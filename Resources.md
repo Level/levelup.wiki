@@ -8,7 +8,7 @@
 ## Getting started with LevelDB on Node
 
  * **Part 1**: [What is LevelDB Anyway?](http://dailyjs.com/2013/04/18/leveldb-and-node-1/)
- * **Part 2**: [Getting Up and Running](http://dailyjs.com/2013/05/03/leveldb-and-node-2/)
+ * **Part 2**: [Getting Up and Running](http://dailyjs.com/2013/05/02/leveldb-and-node-2/)
  * **Part 3**: *Coming soon*
 
 Also see the [LevelUP README](https://github.com/rvagg/node-levelup#readme) for thorough information on how to use LevelDB in Node.
@@ -16,7 +16,7 @@ Also see the [LevelUP README](https://github.com/rvagg/node-levelup#readme) for 
 <a name="articles"></a>
 ## Articles
 
-### [The Ultimate Database of The Future](http://async.ly/#The-ultimate-database-of-the-future)
+### [The Ultimate Database of The Future](https://medium.com/node-js-javascript/the-ultimate-database-of-the-future-45e0d00f153c#.h3eew5mtx)
 
 An introduction to LevelDB, by [@hij1nx](https://github.com/h1jinx).
 
@@ -31,15 +31,15 @@ An introductory article about Node and LevelDB, by [@richorama](https://github.c
 ### [Brincando com LevelDB](http://udgwebdev.com/brincando-com-leveldb)
 An brazilian post which explain how to build a simple API using Express + LevelUP, by [@caio-ribeiro-pereira](https://github.com/caio-ribeiro-pereira) 
 
-### [LevelDB](https://github.com/oren/oren.github.com/blob/master/posts/leveldb.md)
+### [LevelDB](http://oren.github.io/blog/leveldb.html)
 
 An introductory article about Node and LevelDB, by [@oren](https://github.com/oren)
 
-### [Creating table-like structure in LevelDB with sublevel](https://github.com/oren/oren.github.io/blob/master/posts/sublevel.md)
+### [Creating table-like structure in LevelDB with sublevel]()
 
 On using [level-sublevel](https://github.com/dominictarr/level-sublevel) to achieve a separation of data buckets, by [@oren](https://github.com/oren)
 
-### [Lexicographical Key Sorting in LevelDB](http://luke.xxx/post/52916123542/lexicographical-key-sorting-in-leveldb)
+### [Lexicographical Key Sorting in LevelDB]()
 
 Understanding what lexicographical sorting is and how its used in LevelDB to do great things like range queries, by [@st-luke](https://github.com/st-luke)
 
