@@ -7,7 +7,7 @@
 <a name="start"></a>
 ## Getting started with LevelDB on Node
 
- * **Part 1**: [What is LevelDB Anyway?](http://dailyjs.com/2013/04/19/leveldb-and-node-1/)
+ * **Part 1**: [What is LevelDB Anyway?](http://dailyjs.com/2013/04/18/leveldb-and-node-1/)
  * **Part 2**: [Getting Up and Running](http://dailyjs.com/2013/05/03/leveldb-and-node-2/)
  * **Part 3**: *Coming soon*
 
