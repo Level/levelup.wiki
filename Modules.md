@@ -784,7 +784,7 @@ Stream data into LevelDB via [level-store](https://github.com/juliangruber/level
 
 ### [level-batch-stream](https://github.com/jcrugzz/level-batch-stream)
 
-A stream interface for executing batches into any `levelup` instance passed in. Expects a stream of arrays or single of batch objects (e.g `{ type: put, key: 'hello', value: 'world' }`). Best when used in conjunction with [`batch-stream`](https://github.com/segmentio/batch-stream) for tweaking batch size and [`concurrent-writable`](https://github.com/jcrugzz/concurrent-writable) to tweak the concurrent writes to the database.
+A stream interface for executing batches into any `levelup` instance passed in. Expects a stream of arrays or single of batch objects (e.g `{ type: put, key: 'hello', value: 'world' }`). Best when used in conjunction with [`batch-stream`](https://github.com/segmentio/batch-stream) or [`byte-stream`](https://github.com/maxogden/byte-stream) for tweaking batch size and [`concurrent-writable`](https://github.com/jcrugzz/concurrent-writable) to tweak the concurrent writes to the database.
 
 ### [level-write-stream](https://github.com/Raynos/level-write-stream)
 
