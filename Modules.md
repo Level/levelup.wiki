@@ -74,6 +74,9 @@ A responsive, Node.js-style database ideal for realtime data. Highly modular and
 
 A full-featured timeseries database on top of LevelDB. Includes a library for streaming statistical operations on timeseries data including joins, aggregates, filters, and map-like operations.
 
+### [NanoSQL](https://github.com/ClickSimply/Nano-SQL)
+
+A small (10Kb) RDBMS abstraction on top of LevelUP that also runs in the browser with undo/redo support, immutable objects and IndexedDB persistence.
 
 
 
