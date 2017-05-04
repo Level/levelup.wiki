@@ -78,6 +78,10 @@ A full-featured timeseries database on top of LevelDB. Includes a library for st
 
 A small (10Kb) RDBMS abstraction on top of LevelUP that also runs in the browser with undo/redo support, immutable objects and IndexedDB persistence.
 
+### [vertical](https://github.com/zy445566/vertical)
+
+levelDB distributed,Server and Client!
+
 
 
 
