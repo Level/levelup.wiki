@@ -58,6 +58,11 @@ HTTP request handlers for building web services on top of LevelDB. *(Not in acti
 
 PouchDB is a JavaScript library that allows you to store and query data offline, and then sync with CouchDB when online. Uses LevelUP when run in Node, and [can use any *DOWN adapter](http://pouchdb.com/adapters.html#pouchdb_in_node_js) in the browser, in Node, or [as its own server](https://github.com/pouchdb/pouchdb-server).
 
+### [RxDB](https://github.com/pubkey/rxdb)
+RxDB is an event-driven database based on pouchDB. It is optimized for reactive programming with observables.
+Events and state is automatically shared between multiple browser-tabs. Queries are defined by the mongoDB mango-standard. Fields can be encrypted. It's easy to import/export the whole database or parts of it via json.
+It also has an optional ORM and schemas.
+
 ### [pushdb](https://github.com/mikeal/pushdb)
 
 A programmable database with document storage and unique indexing capabilities.
