@@ -1,4 +1,4 @@
-By default, typescript should be able to infer the option-types based off the `AbstractLevelDOWN` (typed) implementation you give it. For example, give:
+By default, typescript should be able to infer the option-types based off the `AbstractLevelDOWN` (typed) implementation you give it. For example, given:
 
 ```ts
 import * as levelup from 'levelup';
