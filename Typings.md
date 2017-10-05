@@ -11,7 +11,7 @@ let db = levelup(encode(leveldown('./db')));
 the `db` type will be inferred, and equivalent to: 
 
 ```ts
-type DbType = levelup.LevelUp<
+type DbType = LevelUp<
   any,
   any,
   LevelDownOptions,
