@@ -1,4 +1,8 @@
-Applications built with LevelUp.
+> 🐔 **Note.** We are in the process of moving this list of applications to [Level/awesome](https://github.com/Level/awesome). If you'd like to add yours, please consider making a PR to `Level/awesome` (see [Contributing](https://github.com/Level/awesome#contributing)) instead of editing this wiki. We welcome all contributions. Thanks for sharing your work! ❤️ 
+
+---
+
+Applications built with Level.
 
 * [levelweb](https://github.com/hij1nx/levelweb) — A GUI for LevelDB management. Includes builtin visualization tools.
 * [tsd](https://github.com/hij1nx/tsd) — spins up a server to receive time-series data via tcp streams and then graphs it in the browser via web-sockets
