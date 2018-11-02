@@ -87,6 +87,10 @@ A small (10Kb) RDBMS abstraction on top of LevelUP that also runs in the browser
 
 levelDB distributed,Server and Client!
 
+### [level-fact-base](https://github.com/smallhelm/level-fact-base)
+
+Store immutable facts and query them with datalog. (inspired by [Datomic](https://www.datomic.com/))
+
 
 
 
