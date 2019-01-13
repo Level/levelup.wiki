@@ -7,7 +7,6 @@
  - **[ORMs](#orms)** - Object Relational Models
  - **[Plugins](#plugins)** - extending LevelUP
  - **[Modules](#modules-1)** - using LevelUP or providing external utilities for LevelUP
- - **[write-streams](#write-streams)** - write stream implementations for writing data to LevelUP
 
 <a name="orms"></a>
 ## ORMs
@@ -498,45 +497,3 @@ Manipulate string ranges for `db.createReadStream()`
 ### [suckit](https://github.com/deoxxa/suckit)
 
 Stream data into LevelDB via [level-store](https://github.com/juliangruber/level-store) over HTTP.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<a name="write-streams"></a>
-## write-streams
-
-### [level-batch-stream](https://github.com/jcrugzz/level-batch-stream)
-
-A stream interface for executing batches into any `levelup` instance passed in. Expects a stream of arrays or single of batch objects (e.g `{ type: put, key: 'hello', value: 'world' }`). Best when used in conjunction with [`batch-stream`](https://github.com/segmentio/batch-stream) or [`byte-stream`](https://github.com/maxogden/byte-stream) for tweaking batch size and [`concurrent-writable`](https://github.com/jcrugzz/concurrent-writable) to tweak the concurrent writes to the database.
-
-### [level-write-stream](https://github.com/Raynos/level-write-stream)
-
-The `db.createWriteStream()` interface factored out into a separate module. Only requires
-`db.put()` and `db.batch()`. Useful to implement a LevelUP style interface or with
-[LevelDOWN](https://github.com/rvagg/node-leveldown)
-
-### [level-writestream](https://github.com/pgte/level-writestream)
-
-Streams2-compliant write stream for LevelUP.
