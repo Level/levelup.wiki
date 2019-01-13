@@ -4,105 +4,11 @@
 
 # Modules
 
- - **[Complete databases](#databases)** - Node.js databases built with LevelUP / LevelDB
- - **[ORMs](#orms)** - Object Relational Models that make 
- - **[Storage back-ends](#storage)** - Alternative storage back-ends for LevelUP
+ - **[ORMs](#orms)** - Object Relational Models
  - **[Plugins](#plugins)** - extending LevelUP
-   - ***[Replication](#replication)***
  - **[Modules](#modules-1)** - using LevelUP or providing external utilities for LevelUP
  - **[write-streams](#write-streams)** - write stream implementations for writing data to LevelUP
  - **[Tools](#tools)** - LevelUP / LevelDB related tools and utilities
-
-
-
-
-
-
-
-
-
-
-
-<a name="databases"></a>
-## Complete databases
-
-### [couchup](https://github.com/mikeal/couchup)
-
-A CouchDB implementation on top of LevelUP.
-
-### [dat](https://github.com/maxogden/dat)
-
-Dat is a built on top of LevelDB and lets you build streaming data pipelines that can be shared and replicated by others.
-
-### [firedup](https://github.com/eugeneware/firedup)
-
-A node.js implementation of firebase based on leveldb/levelup
-
-### [len](https://github.com/binocarlos/len)
-
-Len is a resource booking database using LevelDB for storage.  Useful for calendar and gantt chart apps and for questions like 'can a customer book this resource starting X and ending Y'.
-
-### [lem](https://github.com/binocarlos/lem)
-
-Lem is a telemetry storage database using LevelDB.  Keys are indexed by timestamp and you can read values in-between 2 points in time.
-
-### [LevelGraph](https://github.com/mcollina/node-levelgraph)
-
-A Graph database built on top of LevelUP with pattern-matching and join support.
-
-### [LinvoDB](https://github.com/Ivshti/linvodb3)
-
-Persistent database on top of LevelUp for Node.js/NW.js with MongoDB-style queries, Mongoose-like models and a map/reduce system.
-
-### [PlumbDB](https://github.com/maxogden/plumbdb)
-
-HTTP request handlers for building web services on top of LevelDB. *(Not in active development)*
-
-### [PouchDB](http://pouchdb.com/)
-
-PouchDB is a JavaScript library that allows you to store and query data offline, and then sync with CouchDB when online. Uses LevelUP when run in Node, and [can use any *DOWN adapter](http://pouchdb.com/adapters.html#pouchdb_in_node_js) in the browser, in Node, or [as its own server](https://github.com/pouchdb/pouchdb-server).
-
-### [RxDB](https://github.com/pubkey/rxdb)
-RxDB is an event-driven database based on pouchDB. It is optimized for reactive programming with observables.
-Events and state is automatically shared between multiple browser-tabs. Queries are defined by the mongoDB mango-standard. Fields can be encrypted. It's easy to import/export the whole database or parts of it via json.
-It also has an optional ORM and schemas.
-
-### [pushdb](https://github.com/mikeal/pushdb)
-
-A programmable database with document storage and unique indexing capabilities.
-
-### [search-index](https://github.com/fergiemcdowall/search-index)
-
-A persistent full text search engine for the browser and Node.js
-
-### [tacodb](https://github.com/dominictarr/tacodb)
-
-A responsive, Node.js-style database ideal for realtime data. Highly modular and adaptable, allowing extension with the level* module ecosystem.
-
-### [timestreamdb](https://github.com/brycebaril/timestreamdb)
-
-A full-featured timeseries database on top of LevelDB. Includes a library for streaming statistical operations on timeseries data including joins, aggregates, filters, and map-like operations.
-
-### [NanoSQL](https://github.com/ClickSimply/Nano-SQL)
-
-A small (10Kb) RDBMS abstraction on top of LevelUP that also runs in the browser with undo/redo support, immutable objects and IndexedDB persistence.
-
-### [vertical](https://github.com/zy445566/vertical)
-
-levelDB distributed,Server and Client!
-
-### [level-fact-base](https://github.com/smallhelm/level-fact-base)
-
-Store immutable facts and query them with datalog. (inspired by [Datomic](https://www.datomic.com/))
-
-
-
-
-
-
-
-
-
 
 <a name="orms"></a>
 ## ORMs
@@ -116,118 +22,10 @@ Dulcimer allows you define JSON models and then helps you manage indexes, childr
 skeyma turns a ES6-like template string (like `${forumId}/${postId}`) into parse/serialize stream transforms that convert objects like `{forumId, postId, text}` into KV objects like `{key, text}` and back.
 
 
-
-
-
-
-
-
-
-
-<a name="storage"></a>
-## Storage back-ends
-
-### [asyncstorage-down](https://github.com/tradle/asyncstorage-down)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilizes AsyncStorage from React Native. Can be used as an alternative backend to LevelUP.
-
-### [azureleveldown](https://github.com/richorama/azureleveldown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using Windows Azure Table Storage.
-
-
-### [cachedown](https://github.com/mvayngrib/cachedown)
-
-An implementation of the LevelDOWN API that wraps another leveldown instance with an lru-cache for faster gets/puts
-
-### [dynamo-down](https://github.com/jed/dynamo-down)
-
-An implementation of the LevelDOWN API using AWS's [DynamoDB](http://aws.amazon.com/dynamodb) as the backend.
-
-### [FruitDOWN](https://github.com/nolanlawson/fruitdown)
-
-Yet another IndexedDB LevelUP implementation, but optimized to run in every IndexedDB version, including Apple's.
-
-### [indexedup](https://github.com/ricardobeat/indexedup)
-
-Another implementation of the LevelUP API sitting in front of **IndexedDB in browsers**.
-
-### [jsondown](https://github.com/toolness/jsondown)
-
-A drop-in replacement for LevelDOWN that writes to a JSON file on disk. It also retains the contents of the entire JSON file in memory, so it's only really useful for debugging purposes and/or very small data stores that need just a pinch of persistence.
-
-### [level.js](https://github.com/maxogden/level.js)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) sitting in front of **IndexedDB in browsers**. Can be used as an alternative backend to LevelUP.
-
-### [LevelDOWN](https://github.com/rvagg/node-leveldown)
-
-A pure C++ LevelDB binding, exposing raw LevelDB operations. The default storage engine installed when you `npm install level`. Also the default engine that [LevelUP](https://github.com/rvagg/node-levelup) looks for when you don't provide a `'db'` option.
-
-### [leveldown-basho](https://www.npmjs.com/package/leveldown-basho)
-
-A LevelDOWN-compatible Node.js binding for [Basho's LevelDB fork](https://github.com/basho/leveldb) (which is used in Riak).
-
-### [LevelUP](https://github.com/rvagg/node-levelup) 
-
-Designed to allow swappable storage back-ends using the `'db'` option.
-
-### [localstorage-down](https://github.com/No9/localstorage-down)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that utilizes localStorage. Supports Android, iOS, and Blackberry via PhoneGap. Can be used as an alternative backend to LevelUP.
-
-### [MedeaDOWN](https://github.com/kesla/medeadown)
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using [medea](https://github.com/argo/medea) as the backend.
-
-### [MemDOWN](https://github.com/rvagg/node-memdown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a pure-memory backend. Very fast, but limited storage. Can be used as an alternative backend to LevelUP.
-
-### [MongoDOWN](https://github.com/watson/mongodown)
-
-A drop-in replacement for LevelDOWN that runs on MongoDB.
-
-### [MysqlDOWN](https://github.com/kesla/mysqldown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a mysql backend.
-
-### [RedisDOWN](https://github.com/hmalphettes/redisdown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [redis](http://redis.io) backend.
-
-### [RiakDOWN](https://github.com/nlf/riakdown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) using a [riakpbc](https://github.com/nlf/riakpbc) backend.
-
-### [rocksdb](https://www.npmjs.com/package/rocksdb)
-
-A Node.js [RocksDB](http://rocksdb.org/) binding, LevelDOWN-compatible.
-
-### [sheet-down](https://github.com/jed/sheet-down)
-
-The LevelDOWN API over [Google Sheets](https://docs.google.com/spreadsheets).
-
-### [SQLdown](https://github.com/calvinmetcalf/SQLdown)
-
-An implementation of the LevelDOWN API (passes the [Abstract LevelDOWN](https://github.com/rvagg/node-abstract-leveldown) tests suite) that can use sqlite3, postgres, mysql, or websql as a backend, uses [knex](https://github.com/tgriesser/knex).
-
-
-
-
-
-
-
-
-
-
-
-
 <a name="plugins"></a>
 ## Plugins
 
 **Plugins** extend LevelUP in some way, providing additional functionality beyond that provided by the core.
-
-
 
 ### [byteup](https://github.com/eugeneware/byteup)
 
@@ -261,12 +59,6 @@ db.ensureIndex('tags');
 db.ensureIndex('num');
 db.query({ $and: [ { tags: 'tag1' }, { num: { $lt: 100 } } ] }); // results stream
 ```
-
-### [Level TTL](https://github.com/rvagg/node-level-ttl)
-
-Add a 'ttl' (time-to-live) option to LevelUP for `put()` and `batch()`. Entries will be automatically cleared after the specified number of milliseconds.
-
-See also [Tiny Level TTL](#Tiny Level TTL).
 
 ### [level-atomics](https://github.com/IndigoUnited/node-level-atomics)
 
@@ -504,72 +296,6 @@ db.dropIndex('car.make');
 ### [Tiny Level TTL](https://github.com/ArtskydJ/tiny-level-ttl)
 
 A levelup plugin that enforces a time to live (TTL) on a given (sub)database. Supports `level-sublevel` 5 & 6, and `level-spaces`. Also respects `level-lock` locks.
-
-See also [Level TTL](#Level TTL).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Replication
-
-### [level-2pc](https://github.com/hij1nx/level-2pc)
-
-A two-phase commit protocol.
-
-### [level-couch-sync](https://github.com/dominictarr/level-couch-sync)
-
-Replicate from CouchDB to LevelDB.
-
-### [level-master](https://github.com/dominictarr/level-master)
-
-Master-Slave replication for LevelUP.
-
-### [level-merkle](https://github.com/dominictarr/level-merkle)
-
-Uses [merkle-trees](http://en.wikipedia.org/wiki/Merkle_tree) to replicate data sets.
-Data must be sets, and currently, deletes are not supported.
-
-### [level-replicate](https://github.com/dominictarr/level-replicate)
-
-master-master replication with levelup. Implements scuttlebutt style handshake and then syncs data, then replicates real time changes.
-
-### [level-replicator](https://github.com/hij1nx/level-replicator)
-
-master-master replication, same goal as `level-replicate` but different approach.
-
-
-
-
-
-
-
-
-
-
-
 
 
 <a name="modules"></a>
@@ -815,9 +541,6 @@ The `db.createWriteStream()` interface factored out into a separate module. Only
 ### [level-writestream](https://github.com/pgte/level-writestream)
 
 Streams2-compliant write stream for LevelUP.
-
-### [level-ws](https://github.com/Level/level-ws)
-`level-ws` was extracted from the core LevelUP at version 0.18.0 and provides the most basic general-case WriteStream for LevelUP.
 
 
 
