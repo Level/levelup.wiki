@@ -8,7 +8,6 @@
  - **[Plugins](#plugins)** - extending LevelUP
  - **[Modules](#modules-1)** - using LevelUP or providing external utilities for LevelUP
  - **[write-streams](#write-streams)** - write stream implementations for writing data to LevelUP
- - **[Tools](#tools)** - LevelUP / LevelDB related tools and utilities
 
 <a name="orms"></a>
 ## ORMs
@@ -541,37 +540,3 @@ The `db.createWriteStream()` interface factored out into a separate module. Only
 ### [level-writestream](https://github.com/pgte/level-writestream)
 
 Streams2-compliant write stream for LevelUP.
-
-
-
-
-
-
-
-
-
-
-
-
-<a name="tools"></a>
-## Tools
-
-### [lev](https://github.com/hij1nx/lev)
-
-A CLI REPL interface for LevelDB. Useful for exploring your LevelDB stores.
-
-### [level-benchmarks](https://www.npmjs.com/package/level-benchmarks)
-
-Run benchmarks against levelup-compatible engines
-
-### [leveldb-repl](https://github.com/lapwinglabs/leveldb-repl)
-
-Super simple REPL for LevelDB. Supports filter globbing.
-
-### [levelhud](https://github.com/ricardobeat/levelhud)
-
-LevelDB GUI with an interactive console.
-
-### [levelweb](https://github.com/hij1nx/levelui)
-
-A LevelDB GUI. Includes simple data visualization tools.
