@@ -29,10 +29,6 @@ skeyma turns a ES6-like template string (like `${forumId}/${postId}`) into parse
 
 Adds the awesome [bytewise](https://github.com/deanlandolt/bytewise) sortable javascript type encoding as a native encoding for LevelUP.
 
-### [bytewise](https://github.com/deanlandolt/bytewise)
-
-A binary serialization which sorts bytewise for arbitrarily complex data structures, respecting typewise structured sorting efficiently.
-
 ### [changeset](https://github.com/eugeneware/changeset)
 
 Library to diff JSON objects into atomic put and delete operations, and apply change sets to objects. Useful with Levelup/LevelDB object synchronization. 
